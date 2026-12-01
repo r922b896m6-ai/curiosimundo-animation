@@ -1,0 +1,9 @@
+# PIXELDATO · 03 · GTA VI: dónde conseguir el Truffade Thrax (guía, hasta 60 s)
+# rate|pitch|pausa|texto
++12%|+3Hz|0.15|Cinco pasos. Eso necesitas para llevarte uno de los súper coches más rápidos de GTA seis: el Truffade Thrax… y aparece encima de un remolque.
++10%|+1Hz|0.15|Paso uno: llega al capítulo tres y haz el trabajo de Randy para conseguir el clonador de llaves.
++10%|+0Hz|0.15|Paso dos: ve a Hamlet, en el condado de Vice-Dale. Aquí, justo aquí: el circuito Boone Speedway.
++10%|+1Hz|0.15|Paso tres: para en la entrada del estacionamiento sur y guarda la partida.
++10%|+1Hz|0.15|Paso cuatro: revisa el estacionamiento. El Thrax sale al azar, sobre el remolque de una camioneta. Si no está, carga la partida y repite.
++10%|+2Hz|0.15|Paso cinco: clona la llave y llévatelo. Después regístralo y quítale el rastreador, o véndeselo a Randy.
++10%|+4Hz|0|¿Cuántos intentos te costó que apareciera? Te leo en comentarios.

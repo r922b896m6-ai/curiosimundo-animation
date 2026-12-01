@@ -1,0 +1,11 @@
+# Escenas con tiempos y subtítulos (generado)
+
+| Escena | Tiempo | Narración | Subtítulos |
+|---|---|---|---|
+| 1 | 0.3–9.4 s | Cinco pasos. Eso necesitas para llevarte uno de los súper coches más rápidos de GTA seis: el Truffade Thrax… y aparece encima de un remolque. | `0.3s` Cinco pasos.<br>`2.1s` Eso necesitas para<br>`3.2s` llevarte uno de<br>`3.9s` los súper coches<br>`4.8s` más rápidos de<br>`5.5s` GTA seis:<br>`6.5s` el Truffade Thrax…<br>`7.7s` y aparece encima<br>`8.6s` de un remolque. |
+| 2 | 9.8–15.2 s | Paso uno: llega al capítulo tres y haz el trabajo de Randy para conseguir el clonador de llaves. | `9.8s` Paso uno:<br>`10.7s` llega al capítulo<br>`11.7s` tres y haz<br>`12.3s` el trabajo de<br>`12.9s` Randy para<br>`13.5s` conseguir el<br>`14.1s` clonador de<br>`14.6s` llaves. |
+| 3 | 15.6–22.4 s | Paso dos: ve a Hamlet, en el condado de Vice-Dale. Aquí, justo aquí: el circuito Boone Speedway. | `15.6s` Paso dos:<br>`16.5s` ve a Hamlet,<br>`17.3s` en el condado<br>`18.0s` de Vice-Dale.<br>`19.5s` Aquí,<br>`20.2s` justo aquí:<br>`21.1s` el circuito Boone<br>`21.9s` Speedway. |
+| 4 | 22.8–26.8 s | Paso tres: para en la entrada del estacionamiento sur y guarda la partida. | `22.8s` Paso tres:<br>`23.7s` para en la<br>`24.1s` entrada del<br>`24.7s` estacionamiento<br>`25.5s` sur y guarda<br>`26.2s` la partida. |
+| 5 | 27.2–36.9 s | Paso cuatro: revisa el estacionamiento. El Thrax sale al azar, sobre el remolque de una camioneta. Si no está, carga la partida y repite. | `27.2s` Paso cuatro:<br>`28.2s` revisa el<br>`28.6s` estacionamiento.<br>`30.3s` El Thrax sale<br>`31.1s` al azar,<br>`31.8s` sobre el remolque<br>`32.6s` de una camioneta.<br>`34.4s` Si no está,<br>`35.4s` carga la partida<br>`36.3s` y repite. |
+| 6 | 37.3–44.1 s | Paso cinco: clona la llave y llévatelo. Después regístralo y quítale el rastreador, o véndeselo a Randy. | `37.3s` Paso cinco:<br>`38.3s` clona la llave<br>`39.0s` y llévatelo.<br>`40.5s` Después regístralo<br>`41.6s` y quítale el<br>`42.2s` rastreador,<br>`42.9s` o véndeselo a<br>`43.6s` Randy. |
+| 7 | 44.5–48.6 s | ¿Cuántos intentos te costó que apareciera? Te leo en comentarios. | `44.5s` ¿Cuántos intentos<br>`45.3s` te costó que<br>`45.9s` apareciera?<br>`47.4s` Te leo en<br>`47.8s` comentarios. |

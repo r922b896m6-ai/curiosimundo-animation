@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- Banner de YouTube PIXELDATO 2560×1440. Zona segura 1546×423 centrada; decoración pixelada fuera de ella. -->
+<html data-width="2560" data-height="1440" data-fps="30" data-duration="1">
+<head><script src="logo.js"></script>
+<style>body{margin:0;background:radial-gradient(1500px 700px at 50% 50%, #2a1a52, #120B24 62%, #0a0614)}
+.grp{position:absolute;left:0;right:0;top:540px;height:360px;display:flex;align-items:center;justify-content:center;gap:56px}
+.n{font:400 200px/1 'Bebas Neue';letter-spacing:.06em;color:#fff}.n em{font-style:normal;color:#B6FF3B}
+.t{font:800 32px/1.2 Inter;letter-spacing:.14em;color:#c9c2e8;text-transform:uppercase;margin-top:4px}.t b{color:#3BE8FF}</style></head>
+<body><section class="scene" id="p" data-start="0" data-duration="1"></section>
+<script>
+const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 2560 1440'); s.setAttribute('width', 2560); s.setAttribute('height', 1440); s.style.cssText = 'position:absolute;inset:0'; document.getElementById('p').append(s);
+const mk = (t, a, p = s) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.append(e); return e; };
+const rnd = i => ((Math.sin(i * 12.9898) * 43758.5453) % 1 + 1) % 1;
+for (let i = 0; i < 160; i++) { const x = Math.floor(rnd(i) * 160) * 16, y = Math.floor(rnd(i + 500) * 90) * 16; if (x > 480 && x < 2080 && y > 480 && y < 960) continue; const sz = 8 + Math.floor(rnd(i + 900) * 3) * 8; mk('rect', { x, y, width: sz, height: sz, fill: ['#B6FF3B', '#3BE8FF', '#ff4fa3', '#fff'][i % 4], opacity: .12 + rnd(i + 77) * .25 }); }
+const pix = (x, y, u, rows, fill, op = .3) => rows.forEach((r, j) => [...r].forEach((c, i) => c === 'X' && mk('rect', { x: x + i * u, y: y + j * u, width: u, height: u, fill, opacity: op })));
+pix(240, 360, 18, ['..XXXX..', '.XXXXXX.', 'XXX..XXX', 'XX.XX.XX', 'XX.XX.XX', 'XXX..XXX', '.XXXXXX.', '..XXXX..'], '#B6FF3B');            // moneda pixel
+pix(2140, 400, 18, ['.XX.XX.', 'XXXXXXX', 'XXXXXXX', '.XXXXX.', '..XXX..', '...X...'], '#ff4fa3');                                                                // corazón
+pix(300, 1000, 16, ['....XX....', '...XXXX...', 'XXXXXXXXXX', '.XXXXXXXX.', '..XXXXXX..', '.XXX..XXX.', 'XX......XX'], '#3BE8FF');                                 // estrella
+pix(2120, 980, 16, ['.XXXXXXXXXX.', 'XXXXXXXXXXXX', 'XX.XXXXXX.XX', 'X...XXXX.X.X', 'XX.XXXXXXX.X', 'XXXXX..XXXXX', 'XXX......XXX'], '#B6FF3B');                     // mando
+pix(1180, 220, 14, ['XXXXXXXXXXXXXX', 'X............X', 'X.XX.XX.XX.XX.', 'X............X', 'XXXXXXXXXXXXXX'], '#3BE8FF', .18);                                    // barra de vida (fuera de la zona segura)
+document.getElementById('p').insertAdjacentHTML('beforeend', '<div class="grp"><svg id="m" viewBox="0 0 300 300" width="260" height="260"></svg><div><div class="n">PIXEL<em>DATO</em></div><div class="t">datos y curiosidades de <b>videojuegos</b></div></div></div>');
+MARK(document.getElementById('m'), 150, 150, 280);
+</script>
+</body></html>

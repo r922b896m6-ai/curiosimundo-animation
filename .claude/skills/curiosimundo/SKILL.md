@@ -3,19 +3,9 @@ name: curiosimundo
 description: Reglas del canal de TikTok CURIOSIMUNDO para guiones, narración, subtítulos y vídeos givemotion. Úsala siempre que se cree, edite o anime un vídeo, guion, calendario, descripción o hashtags de CURIOSIMUNDO.
 ---
 
-# CURIOSIMUNDOS (antes CURIOSIMUNDO): reglas del canal
+# CURIOSIMUNDO: reglas del canal
 
-**Nombre (decisión del 1 de diciembre de 2026):** CURIOSIMUNDOS. Lema: "Curiosidades del mundo real… y de los videojuegos".
-Marca, foto de perfil y banner en `branding/` (`logo.js` dibuja la marca: anillo amarillo en forma de C, planeta blanco y tres píxeles).
-En los vídeos nuevos escribe CURIOSI<amarillo>MUNDOS</amarillo>. Narración en español, 9:16 para TikTok.
-
-## Vídeos de videojuegos (nueva sección)
-- Datos y curiosidades de videojuegos: récords, historia, secretos de desarrollo, cifras de ventas, easter eggs famosos.
-- Animación original del canal: **nunca** capturas, gameplay, música, logotipos ni personajes de los juegos (derechos de autor).
-  El nombre del juego se escribe con la tipografía del canal; los objetos se dibujan genéricos (mando, consola, píxeles).
-- Verifica cada cifra (ventas, fechas, récords) con la editora, Guinness o prensa especializada y cítala en la descripción.
-- Mismas reglas de retención y gancho que el resto (número en el fotograma 0, cambio cada 2–4 s, pregunta al final).
-- Hashtags de videojuegos: los del canal + `#videojuegos #gaming #datosgamer` y uno del juego.
+Eslogan: "Un mundo de cosas por descubrir". Narración en español, 9:16.
 
 ## Retención (obligatorio, según las métricas de los primeros vídeos)
 - **Duración:** depende del tipo de vídeo (decisión del dueño del canal, 15 de noviembre de 2026):
@@ -41,7 +31,7 @@ En los vídeos nuevos escribe CURIOSI<amarillo>MUNDOS</amarillo>. Narración en 
 - **Subtítulos:** grandes (unos 90 px), palabra a palabra con píldora amarilla, centrados a unos 1250 px de alto, fuera de la interfaz de TikTok (abajo y a la derecha).
 - **Cierre:** pregunta directa al público ("¿Qué harías tú…? Te leo en comentarios.").
 - **Serie:** "¿Y si…?" solo para escenarios hipotéticos. No fuerces el "¿Y si…?" en una curiosidad, porque cambiaría la duración que le toca.
-- **Hashtags:** `#curiosidades #curiosidadesdelmundo #curiosidadesaleatorias #curiosidadesentiktok #curiosimundos` y uno del tema. Sin #fyp ni #viral.
+- **Hashtags:** `#curiosidades #curiosidadesdelmundo #curiosidadesaleatorias #curiosidadesentiktok #curiosimundo` y uno del tema. Sin #fyp ni #viral.
 
 ## Gancho (obligatorio en TODOS los vídeos, cortos y largos; decisión del dueño del canal, 19 de noviembre de 2026)
 Objetivo: que nadie se vaya en los primeros segundos y que siempre haya un motivo para seguir viendo. Escribe el gancho

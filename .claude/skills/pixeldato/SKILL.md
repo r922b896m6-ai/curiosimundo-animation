@@ -11,8 +11,16 @@ Vídeos en `pixeldato/videos/NN-tema/`. Mismo flujo técnico que CURIOSIMUNDO: `
 
 ## Contenido
 - Datos verificables: récords, ventas, fechas, historia del desarrollo, secretos y easter eggs documentados, cifras técnicas, curiosidades de consolas.
-- **Derechos de autor (obligatorio):** animación original del canal. **Nunca** capturas, gameplay, música, sonidos, logotipos, carátulas ni personajes de los juegos.
-  El nombre del juego se escribe con la tipografía del canal; consolas, mandos y objetos se dibujan genéricos y pixelados, sin copiar diseños reconocibles.
+- **Gameplay (decisión del dueño, 1 de diciembre de 2026):** los vídeos **usan gameplay** y, cuando haga falta, **el mapa del juego con ubicaciones marcadas**.
+  - Solo gameplay **grabado por el dueño del canal** en su propia partida (carpeta `pixeldato/clips/<juego>/`). Nunca descargar ni reutilizar vídeos de otros creadores.
+  - El vídeo debe transformar el material: narración propia, datos, títulos, flechas, zooms y marcas del canal encima. Nada de tramos largos de gameplay sin comentario
+    (clips de 2–6 s, cambio cada 2–4 s).
+  - **Audio del juego silenciado** (`muted`) o muy bajo: la música de los juegos activa reclamaciones de Content ID. Música y efectos, los sintetizados del canal.
+  - Evitar cinemáticas enteras, finales y spoilers grandes sin avisar ("⚠️ spoiler" en pantalla y en la descripción).
+  - Respetar la política de vídeos de cada editora (p. ej., las directrices de contenido de Nintendo o la política de vídeos de Rockstar) y no usar material de juegos aún no publicados.
+- **Mapas:** captura del mapa del juego (del dueño) como imagen de fondo; encima, chinchetas, rutas que se dibujan, zoom a la zona y etiquetas con el estilo del canal.
+  Si no hay captura, mapa esquemático dibujado por el canal.
+- Logotipos y carátulas oficiales: no usarlos como portada; el nombre del juego se escribe con la tipografía del canal.
 - Verifica cada cifra con la editora, Guinness World Records o prensa especializada y cítala en la descripción. Si algo es rumor o leyenda, dilo.
 - Nada de "filtraciones" sin fuente ni fechas de lanzamiento no anunciadas oficialmente.
 

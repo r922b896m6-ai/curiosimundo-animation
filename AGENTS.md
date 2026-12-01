@@ -46,7 +46,7 @@ Loop: plan a shot list (time, what is on screen, camera, transition per scene) �
 | Motion principles in depth (optional) | `.agents/skills/givemotion/references/motion-design.md`; genre structures in `.agents/skills/givemotion/references/genres/` |
 <!-- givemotion:end -->
 
-# Canal CURIOSIMUNDO
+# Canal CURIOSIMUNDOS (antes CURIOSIMUNDO)
 Para cualquier vídeo, guion o calendario de CURIOSIMUNDO, sigue `.claude/skills/curiosimundo/SKILL.md` (duración: "¿Y si…?" 25–35 s, el resto hasta 1 min; dato con
 número en el fotograma 0, cambio visual cada 2–4 s, subtítulos grandes palabra a palabra, pregunta directa al final, serie "¿Y si…?",
 hashtags del canal). Flujo y guía: `produccion/README.md`.

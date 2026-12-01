@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- Banner de YouTube 2560×1440. Zona segura (todos los dispositivos): 1546×423 centrada. Iconos decorativos fuera de esa zona. -->
+<html data-width="2560" data-height="1440" data-fps="30" data-duration="1">
+<head><script src="logo.js"></script>
+<style>body{margin:0;background:radial-gradient(1500px 700px at 50% 50%, #1565C0, #0B2A5B 60%, #071a3a)}
+.grp{position:absolute;left:0;right:0;top:540px;height:360px;display:flex;align-items:center;justify-content:center;gap:40px}.n{font:400 180px/1 'Bebas Neue';letter-spacing:.04em;color:#fff}.n em{font-style:normal;color:#FFD23F}
+.t{font:800 30px/1.2 Inter;letter-spacing:.12em;color:#cfe3ff;text-transform:uppercase;margin-top:6px}.t b{color:#FFD23F}</style></head>
+<body><section class="scene" id="p" data-start="0" data-duration="1"></section>
+<script>
+const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 2560 1440'); s.setAttribute('width', 2560); s.setAttribute('height', 1440); s.style.cssText = 'position:absolute;inset:0'; document.getElementById('p').append(s);
+const mk = (t, a, p = s) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.append(e); return e; };
+for (let i = 0; i < 140; i++) { const x = (Math.sin(i * 12.9898) * 43758.5453 % 1 + 1) % 1 * 2560, y = (Math.sin(i * 78.233) * 12345.678 % 1 + 1) % 1 * 1440; mk('circle', { cx: x, cy: y, r: 1 + (i % 3), fill: '#fff', opacity: .15 + (i % 5) * .08 }); }
+const ic = (x, y, f) => { const g = mk('g', { transform: `translate(${x} ${y})`, fill: 'none', stroke: '#fff', 'stroke-width': 8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: .22 }); f(g); };
+ic(300, 520, g => { mk('circle', { r: 70 }, g); mk('ellipse', { rx: 130, ry: 30, transform: 'rotate(-20)' }, g); });                       // planeta
+ic(700, 1190, g => mk('path', { d: 'M-90 60 L0 -80 L90 60Z M0 -80 L30 60' }, g));                                                          // pirámide
+ic(2240, 520, g => { mk('path', { d: 'M-110 -40 Q-110 -80 -60 -80 L60 -80 Q110 -80 110 -40 L130 40 Q135 80 95 80 Q70 80 55 50 L-55 50 Q-70 80 -95 80 Q-135 80 -130 40Z' }, g); mk('path', { d: 'M-60 -30 V10 M-80 -10 H-40' }, g); mk('circle', { cx: 55, cy: -25, r: 8 }, g); mk('circle', { cx: 80, cy: 0, r: 8 }, g); }); // mando
+ic(1900, 1200, g => [[0, 0], [1, 0], [3, 0], [4, 0], [-1, 1], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [1, 3], [2, 3], [3, 3], [2, 4]].forEach(([i, j]) => mk('rect', { x: (i - 2) * 26, y: (j - 2) * 26, width: 22, height: 22, fill: '#fff', stroke: 'none' }, g))); // corazón pixel
+ic(330, 1050, g => mk('path', { d: 'M0 -90 Q40 -40 30 40 L-30 40 Q-40 -40 0 -90Z M-30 30 L-55 70 M30 30 L55 70 M-10 60 Q0 100 10 60' }, g));      // cohete
+ic(2280, 1080, g => mk('path', { d: 'M0 -70 L20 -20 L72 -18 L30 14 L45 66 L0 36 L-45 66 L-30 14 L-72 -18 L-20 -20Z' }, g));                     // estrella
+document.getElementById('p').insertAdjacentHTML('beforeend', '<div class="grp"><svg id="m" viewBox="0 0 340 340" width="300" height="300"></svg><div><div class="n">CURIOSI<em>MUNDOS</em></div><div class="t">curiosidades del mundo real <b>…y de los videojuegos</b></div></div></div>'); MARK(document.getElementById('m'), 160, 170, 140);
+</script>
+</body></html>

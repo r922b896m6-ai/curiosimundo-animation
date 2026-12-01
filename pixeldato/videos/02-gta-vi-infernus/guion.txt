@@ -1,0 +1,10 @@
+# PIXELDATO · 02 · GTA VI: dónde conseguir el Pegassi Infernus '96 (guía, hasta 60 s)
+# rate|pitch|pausa|texto
++12%|+3Hz|0.15|Piso siete. Ahí, en la azotea de una comisaría de Vice City, está escondido uno de los súper coches más raros de GTA seis: el Infernus del noventa y seis.
++10%|+1Hz|0.15|Paso uno: avanza hasta el capítulo tres y haz el trabajo de Randy para conseguir el clonador de llaves. Sin él, no lo podrás arrancar.
++10%|+0Hz|0.15|Paso dos: ve a la comisaría de Crosstown, en la calle Noroeste nueve, al este del hospital Rockridge.
++10%|+1Hz|0.15|Paso tres: espera en la entrada del garaje a que salga una patrulla, y cuélate detrás sin que te vean.
++10%|+1Hz|0.15|Paso cuatro: sube hasta el piso siete, entre los coches de policía.
++10%|+2Hz|0.15|Paso cinco: clona la llave del Infernus.
++10%|+2Hz|0.15|Y el truco final: no bajes por la rampa. Salta desde el trampolín de la azotea, pierde a la policía, y quítale el rastreador… o véndeselo a Randy.
++10%|+4Hz|0|¿Qué súper coche quieres que busquemos después? Te leo en comentarios.

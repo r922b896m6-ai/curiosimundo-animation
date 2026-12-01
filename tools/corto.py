@@ -5,7 +5,7 @@ En el JS: W('palabra', n), S.id (inicio de escena), D (duración); band(z) da un
 import json, os, re, subprocess
 def norm(s): return re.sub(r'[^\w]', '', s.lower())
 
-def corto(d, title, libs, scenes, titles, js, promo_word, promo_title, music, tail=1.4, hits=(), final=None):
+def corto(d, title, libs, scenes, titles, js, promo_word, promo_title, music, tail=1.4, hits=(), final=None, theme=None, card=True):
     d = d.rstrip('/') + '/'
     words = json.load(open(d + 'voz.json'))
     def W(w, k=1):
@@ -95,6 +95,10 @@ gm.wait(fetch('voz.json').then(r => r.json()).then(words => {{
         fa = round(A(final[0]) - .3, 2)
         fin = f"const fq = document.createElement('div'); fq.style.cssText = \"position:absolute;left:0;right:0;top:250px;text-align:center;font:400 104px/.95 'Bebas Neue'\"; fq.innerHTML = '{final[1]}'; pr.append(fq); tl.to(pr.children[0], {{ opacity: 0, y: -40, duration: .2 }}, {fa}).from(fq, {{ opacity: 0, scale: 1.3, duration: .35, ease: 'expo.out' }}, {fa + .1});"
     html = html.replace('{FINAL}', fin)
+    if not card:
+        html = re.sub(r'<div id="card".*?</div></div>`;', '`;', html, flags=re.S).replace(".from('#card', {{ scale: .6, opacity: 0, duration: .5, ease: 'back.out(1.6)' }}, S.promo + .3)".replace('{{', '{').replace('}}', '}'), '').replace(".to('#card', {{ scale: 1.04, duration: .5, ease: 'sine.inOut', yoyo: true, repeat: 6 }}, S.promo + 1)".replace('{{', '{').replace('}}', '}'), '')
+    if theme:
+        for a, b in theme.items(): html = html.replace(a, b)
     open(d + 'video.html', 'w').write(html)
     secm = [[round(a if isinstance(a, (int, float)) else A(a), 2), round(b if isinstance(b, (int, float)) else A(b), 2), k] for a, b, k in music]
     secm[-1][1] = dur

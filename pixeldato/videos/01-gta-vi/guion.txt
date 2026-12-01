@@ -1,0 +1,10 @@
+# PIXELDATO · 01 · GTA VI: el estreno más grande de la historia (hasta 60 s)
+# rate|pitch|pausa|texto
++12%|+3Hz|0.15|Tres mil setecientos noventa millones de dólares. Eso hizo GTA seis en un solo día.
++10%|+1Hz|0.15|Según Take-Two, es el estreno más grande de la historia del entretenimiento. Ni películas, ni discos, ni otros juegos.
++10%|+0Hz|0.15|Antes de salir, ya había vendido treinta y dos millones y medio de copias.
++10%|+1Hz|0.15|GTA cinco, en dos mil trece, hizo unos ochocientos millones su primer día. Casi cinco veces menos.
++10%|+2Hz|0.15|Y la locura empezó años antes: su primer tráiler sumó noventa millones de vistas en veinticuatro horas. Récord Guinness.
++10%|+0Hz|0.15|Se retrasó dos veces, y llegó por fin el diecinueve de noviembre de dos mil veintiséis.
++10%|+1Hz|0.15|Su mapa es Leonida, inspirado en Florida: Vice City, los Cayos, los pantanos de Grassrivers y Port Gellhorn.
++10%|+4Hz|0|¿Ya lo jugaste? ¿Qué fue lo primero que hiciste en Vice City? Te leo en comentarios.

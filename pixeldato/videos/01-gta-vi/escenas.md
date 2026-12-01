@@ -1,0 +1,12 @@
+# Escenas con tiempos y subtítulos (generado)
+
+| Escena | Tiempo | Narración | Subtítulos |
+|---|---|---|---|
+| 1 | 0.3–5.9 s | Tres mil setecientos noventa millones de dólares. Eso hizo GTA seis en un solo día. | `0.3s` Tres mil<br>`0.8s` setecientos<br>`1.4s` noventa millones<br>`2.2s` de dólares.<br>`3.7s` Eso hizo GTA<br>`4.7s` seis en un<br>`5.3s` solo día. |
+| 2 | 6.3–14.1 s | Según Take-Two, es el estreno más grande de la historia del entretenimiento. Ni películas, ni discos, ni otros juegos. | `6.3s` Según Take-Two,<br>`7.5s` es el estreno<br>`8.1s` más grande de<br>`8.8s` la historia del<br>`9.6s` entretenimiento.<br>`11.3s` Ni películas,<br>`12.3s` ni discos,<br>`13.2s` ni otros juegos. |
+| 3 | 14.5–18.7 s | Antes de salir, ya había vendido treinta y dos millones y medio de copias. | `14.5s` Antes de salir,<br>`15.7s` ya había vendido<br>`16.6s` treinta y dos<br>`17.2s` millones y medio<br>`18.1s` de copias. |
+| 4 | 19.1–26.1 s | GTA cinco, en dos mil trece, hizo unos ochocientos millones su primer día. Casi cinco veces menos. | `19.1s` GTA cinco,<br>`20.2s` en dos mil<br>`20.8s` trece,<br>`21.4s` hizo unos<br>`21.9s` ochocientos<br>`22.5s` millones su primer<br>`23.4s` día.<br>`24.6s` Casi cinco veces<br>`25.6s` menos. |
+| 5 | 26.5–34.0 s | Y la locura empezó años antes: su primer tráiler sumó noventa millones de vistas en veinticuatro horas. Récord Guinness. | `26.5s` Y la locura<br>`27.1s` empezó años antes:<br>`28.3s` su primer tráiler<br>`29.3s` sumó noventa<br>`30.0s` millones de vistas<br>`31.0s` en veinticuatro<br>`31.7s` horas.<br>`33.0s` Récord Guinness. |
+| 6 | 34.4–39.3 s | Se retrasó dos veces, y llegó por fin el diecinueve de noviembre de dos mil veintiséis. | `34.4s` Se retrasó dos<br>`35.3s` veces,<br>`36.0s` y llegó por<br>`36.6s` fin el diecinueve<br>`37.5s` de noviembre de<br>`38.2s` dos mil<br>`38.6s` veintiséis. |
+| 7 | 39.7–46.6 s | Su mapa es Leonida, inspirado en Florida: Vice City, los Cayos, los pantanos de Grassrivers y Port Gellhorn. | `39.7s` Su mapa es<br>`40.4s` Leonida,<br>`41.1s` inspirado en<br>`41.8s` Florida:<br>`42.5s` Vice City,<br>`43.3s` los Cayos,<br>`44.1s` los pantanos de<br>`44.9s` Grassrivers y Port<br>`46.0s` Gellhorn. |
+| 8 | 47.0–52.7 s | ¿Ya lo jugaste? ¿Qué fue lo primero que hiciste en Vice City? Te leo en comentarios. | `47.0s` ¿Ya lo jugaste?<br>`48.7s` ¿Qué fue lo<br>`49.1s` primero que<br>`49.6s` hiciste en Vice<br>`50.3s` City?<br>`51.5s` Te leo en<br>`51.9s` comentarios. |

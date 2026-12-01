@@ -26,7 +26,7 @@ PX.bars = function (s, items, { x0 = 260, y0 = 900, w = 260, gap = 220, h = 700 
   const bg = mk('rect', { x, y: y0 - h, width: w, height: h, fill: 'rgb(255 255 255 / .06)' }, s); const b = mk('rect', { x, y: y0, width: w, height: 0, fill: it.c }, s); const lb = PX.label(s, it.name, x + w / 2, y0 + 80, 70); const vl = PX.label(s, it.label, x + w / 2, y0 - h * it.v / max - 30, 90, it.c);
   return { b, vl, grow: (tl, at, d = .8) => tl.to(b, { attr: { y: y0 - h * it.v / max, height: h * it.v / max }, duration: d, ease: 'power2.out' }, at).from(vl, { opacity: 0, duration: .3 }, at + d * .7) }; }); };
 /* play button panel (a video) */
-PX.player = function (s, x, y, w, h) { const g = mk('g', {}, s); mk('rect', { x, y, width: w, height: h, rx: 30, fill: '#0a0618', stroke: '#3BE8FF', 'stroke-width': 8 }, g);
+PX.player = function (s, x, y, w, h) { const g = mk('g', {}, s); mk('rect', { x, y, width: w, height: h, rx: 30, fill: 'rgb(10 6 24 / .35)', stroke: '#3BE8FF', 'stroke-width': 8 }, g);
   mk('rect', { x: x + w / 2 - 110, y: y + h / 2 - 76, width: 220, height: 152, rx: 40, fill: '#ff4fa3' }, g); mk('path', { d: `M${x + w / 2 - 30} ${y + h / 2 - 45} L${x + w / 2 + 50} ${y + h / 2} L${x + w / 2 - 30} ${y + h / 2 + 45}Z`, fill: '#fff' }, g);
   const bar = mk('rect', { x: x + 40, y: y + h - 50, width: 0, height: 14, rx: 7, fill: '#ff4fa3' }, g); mk('rect', { x: x + 40, y: y + h - 50, width: w - 80, height: 14, rx: 7, fill: 'rgb(255 255 255 / .2)' }, g); g.append(bar); return { g, bar, w }; };
 /* calendar card */

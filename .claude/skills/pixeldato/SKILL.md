@@ -11,7 +11,7 @@ Vídeos en `pixeldato/videos/NN-tema/`. Mismo flujo técnico que CURIOSIMUNDO: `
 
 ## Contenido
 - Datos verificables: récords, ventas, fechas, historia del desarrollo, secretos y easter eggs documentados, cifras técnicas, curiosidades de consolas.
-- **Gameplay (decisión del dueño, 1 de diciembre de 2026):** los vídeos **usan gameplay** y, cuando haga falta, **el mapa del juego con ubicaciones marcadas**.
+- **Gameplay (decisión del dueño, 1 de diciembre de 2026):** los vídeos **usan gameplay** (canal sin monetizar). Fuente preferida: material oficial de la editora (tráileres y vídeos de sus páginas de descargas/prensa); si no hay, clips con licencia Creative Commons con crédito y, cuando haga falta, **el mapa del juego con ubicaciones marcadas**.
   - Solo gameplay **grabado por el dueño del canal** en su propia partida (carpeta `pixeldato/clips/<juego>/`). Nunca descargar ni reutilizar vídeos de otros creadores.
   - El vídeo debe transformar el material: narración propia, datos, títulos, flechas, zooms y marcas del canal encima. Nada de tramos largos de gameplay sin comentario
     (clips de 2–6 s, cambio cada 2–4 s).

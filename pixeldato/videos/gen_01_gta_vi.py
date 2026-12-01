@@ -13,7 +13,7 @@ corto(D, 'PIXELDATO · 01 · GTA VI: el estreno más grande de la historia', ['p
  r'''
   const has = id => !!$(id).querySelector('video');
   const pscene = (id) => { if (has(id)) { const z = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, $(id)); $(id).style.background = '#120B24';
-      const b = band(z); mk('rect', { width: 1920, height: 1080, fill: '#120B24', opacity: .45 }, b); return b; } return scene(id, PX.BG); };
+      const b = band(z); mk('rect', { width: 1920, height: 1080, fill: '#120B24', opacity: .2 }, b); return b; } return scene(id, PX.BG); };
   /* s0: dinero */
   const b0 = pscene('s0'); if (!has('s0')) { const c = PX.city(b0); gm.onFrame($('s0'), (l, i) => c.anim(i.time)); }
   const m0 = PX.counter(b0, 960, 600, 230, v => '$' + PX.num(v)); gm.onFrame($('s0'), (l, i) => m0.set(3790000000 * gm.clamp(.93 + i.time / 6)));
@@ -35,11 +35,13 @@ corto(D, 'PIXELDATO · 01 · GTA VI: el estreno más grande de la historia', ['p
   const b5 = pscene('s5'); const c1 = PX.cal(b5, 420, 330, 'PLAN', '2025', false), c2 = PX.cal(b5, 960, 330, 'MAYO', '26 · 2026', false), c3 = PX.cal(b5, 1500, 330, 'NOVIEMBRE', '19 · 2026', true);
   tl.from(c1.g, { opacity: 0, y: 40, duration: .3 }, S.s5 + .2).from(c1.mark, { draw: 0, duration: .3 }, S.s5 + .5).from(c2.g, { opacity: 0, y: 40, duration: .3 }, S.s5 + .8).from(c2.mark, { draw: 0, duration: .3 }, S.s5 + 1.1)
     .from(c3.g, { opacity: 0, y: 40, scale: 1.2, duration: .4 }, W('diecinueve') - .3).from(c3.mark, { draw: 0, duration: .4 }, W('diecinueve') + .2);
-  /* s6: mapa esquemático con ubicaciones */
-  const b6 = scene('s6', '#0d3b66'); const mp = PX.peninsula(b6); const MZ = mk('g', {}, b6);
-  [['VICE CITY', 'vice', 1380, 760, 0], ['LOS CAYOS', 'cayos', 1000, 1000, 0], ['GRASSRIVERS', 'grassrivers', 1180, 660, -40], ['PORT GELLHORN', 'port', 560, 300, 0]].forEach(([t, w, x, y, dx]) => { const p = mp.pin(x, y, t, dx); tl.from(p, { opacity: 0, y: -60, duration: .35, ease: 'back.out(2)' }, W(w) - .2); });
-  tl.fromTo(b6, { scale: 1.25 }, { scale: 1, duration: 3, ease: 'power2.out', transformOrigin: '50% 50%' }, S.s6);
-  PX.label(b6, 'MAPA ESQUEMÁTICO', 300, 1040, 44, 'rgb(255 255 255 / .6)');
+  /* s6: mapa oficial de Leonida (Rockstar Games) con ubicaciones */
+  const b6 = scene('s6', '#0b6a8a'); const MZ = mk('g', {}, b6); mk('rect', { width: 1920, height: 1080, fill: '#29a9c9' }, MZ);
+  mk('image', { href: 'clips/mapa-leonida-1600.jpg', x: 565, y: 0, width: 789, height: 1080, preserveAspectRatio: 'none' }, MZ);
+  const pin = (x, y, t, dy = -70) => { const g = mk('g', {}, MZ); mk('path', { d: `M${x} ${y} l-16 -30 a22 22 0 1 1 32 0z`, fill: '#ff4fa3', stroke: '#120B24', 'stroke-width': 4 }, g); mk('circle', { cx: x, cy: y - 44, r: 7, fill: '#fff' }, g); PX.label(g, t, x, y + dy, 46, '#B6FF3B'); return g; };
+  [['VICE CITY', 'vice', 1086, 560], ['LOS CAYOS', 'cayos', 1022, 896], ['GRASSRIVERS', 'grassrivers', 923, 716], ['PORT GELLHORN', 'port', 811, 389]].forEach(([t, w, x, y]) => { const p = pin(x, y, t); tl.from(p, { opacity: 0, y: -40, duration: .35, ease: 'back.out(2)' }, W(w) - .2); });
+  tl.fromTo(MZ, { scale: 1 }, { scale: 1.35, duration: 4, ease: 'power1.inOut', transformOrigin: '960px 600px' }, W('vice') - .5);
+  PX.label(b6, 'MAPA OFICIAL · ROCKSTAR GAMES', 960, 1060, 40, 'rgb(255 255 255 / .85)');
 ''', ('ya', 2), '¿YA LO <span style="color:#B6FF3B">JUGASTE</span>?',
  [[0, ('gta', 2), 'tension_up'], [('gta', 2), 'mapa', 'tension'], ['mapa', 99, 'end']], hits=[('cinco', 2), 'guinness', 'diecinueve'],
  final=('qué', '¿QUÉ FUE LO PRIMERO<br>QUE HICISTE EN <span style="color:#B6FF3B">VICE CITY</span>?'), theme=THEME, card=False)
@@ -48,8 +50,8 @@ h = open(D + 'video.html').read(); used = []
 for sid, _ in SC:
     f = CL + sid + '.mp4'
     if os.path.exists(f):
-        rel = os.path.relpath(f, D); used.append(sid)
-        h = re.sub(rf'(<section class="scene" id="{sid}"[^>]*>)', rf'\1<video src="{rel}" muted style="position:absolute;left:0;top:560px;width:1080px;height:608px;object-fit:cover"></video>', h)
+        rel = 'clips/' + sid + '.mp4'; used.append(sid)
+        h = re.sub(rf'(<section class="scene" id="{sid}"[^>]*>)', rf'\1<video src="{rel}" muted style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video><div style="position:absolute;inset:0;background:linear-gradient(rgb(18 11 36 / .88), rgb(18 11 36 / .2) 32%, rgb(18 11 36 / .2) 58%, rgb(18 11 36 / .9) 74%)"></div>', h)
 h = h.replace('<html ', '<html data-brand="pixeldato" ', 1)
 h = h.replace('<div id="frame"></div>', '<div id="frame"></div><div id="logo" style="position:absolute;right:40px;top:1190px;z-index:7;font:400 44px Bebas Neue;letter-spacing:.08em;color:#fff;opacity:.85">PIXEL<span style="color:#B6FF3B">DATO</span></div>')
 h = h.replace('  /* subtítulos verticales', "  { const z = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, pr); MARK(z, 540, 860, 420); tl.from(z, { opacity: 0, scale: .6, duration: .5, ease: 'back.out(1.8)', transformOrigin: '540px 860px' }, S.promo + .2); }\n  /* subtítulos verticales", 1)

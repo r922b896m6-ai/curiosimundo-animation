@@ -1,0 +1,12 @@
+# Escenas con tiempos y subtítulos (generado)
+
+| Escena | Tiempo | Narración | Subtítulos |
+|---|---|---|---|
+| 1 | 0.3–7.6 s | Dos de la mañana. Si conduces solo por una carretera al este de Port Gellhorn, en GTA seis, te puede pasar esto. | `0.3s` Dos de la<br>`0.8s` mañana.<br>`2.1s` Si conduces solo<br>`3.0s` por una carretera<br>`3.9s` al este de<br>`4.4s` Port Gellhorn,<br>`5.4s` en GTA seis,<br>`6.5s` te puede pasar<br>`7.3s` esto. |
+| 2 | 8.0–12.6 s | Paso uno: avanza hasta el capítulo dos. Antes no aparece. | `8.0s` Paso uno:<br>`8.9s` avanza hasta el<br>`9.7s` capítulo dos.<br>`11.5s` Antes no aparece. |
+| 3 | 13.0–21.8 s | Paso dos: de noche y solo, ve a los caminos rurales al este de Port Gellhorn, en el condado de Kelly, cerca del motel Starlet. Aquí. | `13.0s` Paso dos:<br>`13.9s` de noche y<br>`14.4s` solo,<br>`15.1s` ve a los<br>`15.4s` caminos rurales al<br>`16.5s` este de Port<br>`17.1s` Gellhorn,<br>`17.8s` en el condado<br>`18.4s` de Kelly,<br>`19.2s` cerca del motel<br>`20.0s` Starlet.<br>`21.4s` Aquí. |
+| 4 | 22.2–28.7 s | Paso tres: busca un coche abandonado con las luces encendidas. Si no está, vuelve otra noche. | `22.2s` Paso tres:<br>`23.1s` busca un coche<br>`23.9s` abandonado con las<br>`24.8s` luces encendidas.<br>`26.7s` Si no está,<br>`27.7s` vuelve otra noche. |
+| 5 | 29.1–35.6 s | Paso cuatro: enciende la linterna y sigue el rastro por el bosque… hasta un rayo de luz con una mujer flotando en el aire. | `29.1s` Paso cuatro:<br>`30.0s` enciende la<br>`30.6s` linterna y sigue<br>`31.5s` el rastro por<br>`32.2s` el bosque…<br>`32.9s` hasta un rayo<br>`33.5s` de luz con<br>`34.1s` una mujer flotando<br>`35.1s` en el aire. |
+| 6 | 36.0–45.0 s | Cuando te acercas, el ovni la suelta. Ella te pide que le traigas su coche… y de camino, el ovni vuelve. Esta vez, a por ti. | `36.0s` Cuando te acercas,<br>`37.1s` el ovni la<br>`37.7s` suelta.<br>`39.0s` Ella te pide<br>`39.7s` que le traigas<br>`40.3s` su coche…<br>`41.0s` y de camino,<br>`41.9s` el ovni vuelve.<br>`43.6s` Esta vez,<br>`44.5s` a por ti. |
+| 7 | 45.4–50.7 s | Despiertas tres días después, y desbloqueas el trofeo de bronce: La verdad está ahí fuera. | `45.4s` Despiertas tres<br>`46.3s` días después,<br>`47.3s` y desbloqueas el<br>`48.1s` trofeo de bronce:<br>`49.3s` La verdad está<br>`50.1s` ahí fuera. |
+| 8 | 51.1–54.5 s | ¿Tú ya te dejaste abducir? Te leo en comentarios. | `51.1s` ¿Tú ya te<br>`51.5s` dejaste abducir?<br>`53.3s` Te leo en<br>`53.7s` comentarios. |

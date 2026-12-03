@@ -1,0 +1,10 @@
+# PIXELDATO · 04 · GTA VI: el easter egg del ovni (guía, hasta 60 s)
+# rate|pitch|pausa|texto
++12%|+3Hz|0.15|Dos de la mañana. Si conduces solo por una carretera al este de Port Gellhorn, en GTA seis, te puede pasar esto.
++10%|+1Hz|0.15|Paso uno: avanza hasta el capítulo dos. Antes no aparece.
++10%|+0Hz|0.15|Paso dos: de noche y solo, ve a los caminos rurales al este de Port Gellhorn, en el condado de Kelly, cerca del motel Starlet. Aquí.
++10%|+1Hz|0.15|Paso tres: busca un coche abandonado con las luces encendidas. Si no está, vuelve otra noche.
++10%|+1Hz|0.15|Paso cuatro: enciende la linterna y sigue el rastro por el bosque… hasta un rayo de luz con una mujer flotando en el aire.
++10%|+2Hz|0.15|Cuando te acercas, el ovni la suelta. Ella te pide que le traigas su coche… y de camino, el ovni vuelve. Esta vez, a por ti.
++10%|+2Hz|0.15|Despiertas tres días después, y desbloqueas el trofeo de bronce: La verdad está ahí fuera.
++10%|+4Hz|0|¿Tú ya te dejaste abducir? Te leo en comentarios.

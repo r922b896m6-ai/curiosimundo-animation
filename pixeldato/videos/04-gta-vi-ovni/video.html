@@ -1,0 +1,118 @@
+<!doctype html>
+<!-- PIXELDATO · 04 · GTA VI: el easter egg del ovni (TikTok, 9:16, 55.91 s). Dato con número en el fotograma 0. -->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="55.91" data-safe-zone="reels">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/cm.js"></script><script src="lib/px.js"></script><script src="lib/pxlogo.js"></script>
+<style>
+  body { background: radial-gradient(1200px 1400px at 50% 40%, #2a1a52, #120B24 75%); }
+  .ttl { position:absolute; left:40px; right:40px; top:250px; height:290px; display:flex; align-items:center; justify-content:center; text-align:center; z-index:5;
+         font: 400 118px/.92 'Bebas Neue'; text-shadow: 0 10px 40px rgb(0 0 0 / .6); opacity:0; }
+  .ttl em { font-style:normal; color:#B6FF3B; }
+  #frame { position:absolute; left:0; top:556px; width:1080px; height:616px; border-top:4px solid #B6FF3B; border-bottom:4px solid #B6FF3B; z-index:3; pointer-events:none; }
+  #vcaps { position:absolute; inset:0; z-index:8; pointer-events:none; }
+  .vc { position:absolute; left:50px; right:50px; top:1240px; text-align:center; isolation:isolate; font: 850 86px/1.1 Inter; letter-spacing:-.02em; }
+  .vc .w { display:inline-block; padding:0 .14em; --hl:0; position:relative; color: color-mix(in oklab, #120B24 calc(var(--hl) * 100%), #fff);
+           text-shadow: 0 5px 0 rgb(0 10 40 / calc(.7 - var(--hl) * .7)), 0 8px 30px rgb(0 0 0 / calc(.5 - var(--hl) * .5)); }
+  .vc .pl { position:absolute; left:0; top:.02em; height:1.08em; border-radius:.22em; z-index:-1; background:#B6FF3B; }
+  #promo { z-index: 6; }
+</style></head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.5" data-duck="0.45" data-fade-out="1"></audio>
+<audio src="sfx.mp3" data-volume="0.6"></audio>
+<section class="scene" id="s0" data-start="0" data-duration="8.1"><video src="clips/s5.mp4" muted style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video><div style="position:absolute;inset:0;background:linear-gradient(rgb(18 11 36 / .88), rgb(18 11 36 / .2) 32%, rgb(18 11 36 / .2) 58%, rgb(18 11 36 / .9) 74%)"></div></section>
+<section class="scene" id="p1" data-start="8.0" data-duration="5.1"><video src="clips/s2.mp4" muted style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video><div style="position:absolute;inset:0;background:linear-gradient(rgb(18 11 36 / .88), rgb(18 11 36 / .2) 32%, rgb(18 11 36 / .2) 58%, rgb(18 11 36 / .9) 74%)"></div></section>
+<section class="scene" id="map" data-start="13.0" data-duration="9.3"></section>
+<section class="scene" id="p3" data-start="22.2" data-duration="7.01"></section>
+<section class="scene" id="p4" data-start="29.11" data-duration="6.7"></section>
+<section class="scene" id="p5" data-start="35.71" data-duration="9.52"></section>
+<section class="scene" id="p6" data-start="45.13" data-duration="5.75"><video src="clips/s1.mp4" muted style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video><div style="position:absolute;inset:0;background:linear-gradient(rgb(18 11 36 / .88), rgb(18 11 36 / .2) 32%, rgb(18 11 36 / .2) 58%, rgb(18 11 36 / .9) 74%)"></div></section>
+<section class="scene" id="promo" data-start="50.78" data-duration="5.13"></section>
+<div id="frame"></div><div style="position:absolute;right:40px;top:1190px;z-index:7;font:400 44px Bebas Neue;letter-spacing:.08em;color:#fff;opacity:.85">PIXEL<span style="color:#B6FF3B">DATO</span></div><div style="position:absolute;left:40px;top:1190px;z-index:7;font:700 26px Inter;color:#c9c2e8;opacity:.8">Según guías de jugadores · puede variar</div><div id="titles"></div><div id="vcaps"></div>
+<script>
+const D = 55.91, S = {s0: 0, p1: 8.0, map: 13.0, p3: 22.2, p4: 29.11, p5: 35.71, p6: 45.13, promo: 50.78};
+gm.wait(fetch('voz.json').then(r => r.json()).then(words => {
+  const W = CM.W(words, 0), G = { global: true }, tl = gm.timeline(null, G), $ = id => document.getElementById(id), mk = CM.mk;
+  const sv = (id, bg) => { const s = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, $(id)); CM.defs(s); if (bg) $(id).style.background = bg; return s; };
+  const band = (z, y = 560) => mk('svg', { x: 0, y, width: 1080, height: 608, viewBox: '0 0 1920 1080', preserveAspectRatio: 'xMidYMid slice' }, z);
+  const scene = (id, bg) => { const z = sv(id, bg || 'radial-gradient(1200px 1400px at 50% 40%, #2a1a52, #120B24 75%)'); return band(z); };
+  const shake = (el, at, a = 14) => tl.to(el, { x: a, duration: .06 }, at).to(el, { x: -a, duration: .08 }, at + .06).to(el, { x: 0, duration: .1 }, at + .14);
+  const T = [[0, '<em>2:00</em> AM'], [4.51, 'AL ESTE DE<br><em>PORT GELLHORN</em>'], [8.15, '<em>PASO 1</em><br>CAPÍTULO 2'], [13.15, '<em>PASO 2</em><br>DE NOCHE Y SOLO'], [21.22, '<em>AQUÍ</em>'], [22.35, '<em>PASO 3</em><br>EL COCHE ABANDONADO'], [29.26, '<em>PASO 4</em><br>SIGUE EL RASTRO'], [33.13, 'UN RAYO DE<br><em>LUZ</em>'], [35.86, 'EL OVNI<br><em>LA SUELTA</em>'], [42.23, 'EL OVNI<br><em>VUELVE</em>'], [45.28, '<em>3 DÍAS</em><br>DESPUÉS'], [50.78, '']];
+  T.forEach(([at, html], i) => { const h = Object.assign(document.createElement('div'), { className: 'ttl', innerHTML: '<div>' + html + '</div>' }); $('titles').append(h); if (!html) return;
+    const end = T[i + 1] ? T[i + 1][0] : 99;
+    if (at === 0) { h.style.opacity = 1; tl.fromTo(h, { scale: 1.15 }, { scale: 1, duration: .5, ease: 'expo.out' }, 0); }
+    else tl.fromTo(h, { opacity: 0, y: 90, scale: 1.2, filter: 'blur(10px)' }, { opacity: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: .3, ease: 'expo.out' }, at);
+    tl.to(h, { opacity: 0, y: -80, duration: .18, ease: 'power2.in' }, end - .18); });
+  Object.keys(S).slice(1).forEach(id => tl.from($(id), { opacity: 0, duration: .2 }, S[id]));
+
+  const has = id => !!$(id).querySelector('video');
+  const pscene = id => { if (has(id)) { const z = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, $(id)); $(id).style.background = '#120B24';
+      const b = band(z); mk('rect', { width: 1920, height: 1080, fill: '#120B24', opacity: .25 }, b); return b; } return scene(id, 'linear-gradient(#05030d, #120B24)'); };
+  const ufo = (s) => { const g = mk('g', {}, s); PX.sprite(g, -120, -60, 15, ['.....XXXXXX.....', '...XXwwwwwwXX...', 'XXXXXXXXXXXXXXXX', 'XkXXkXXXXkXXkXXX', '.XXXXXXXXXXXXXX.', '....XXXXXXXX....'], '#3BE8FF'); return g; };
+  const beam = (s, x, y0, y1, w = 260) => mk('path', { d: `M${x - 60} ${y0} L${x + 60} ${y0} L${x + w / 2} ${y1} L${x - w / 2} ${y1}Z`, fill: '#B6FF3B', opacity: .35 }, s);
+  const person = (s, col = '#fff') => PX.sprite(s, 0, 0, 12, ['.XX.', 'XXXX', '.XX.', 'XXXX', 'X..X'], col);
+  const stars = s => { for (let i = 0; i < 90; i++) mk('rect', { x: gm.random('x' + i) * 1920, y: gm.random('y' + i) * 700, width: 6, height: 6, fill: '#fff', opacity: .3 + gm.random('o' + i) * .6 }, s); };
+  const trees = (s, y = 900) => { for (let i = 0; i < 16; i++) PX.sprite(s, i * 125 - 20, y - 260 - (i % 3) * 30, 20, ['..XX..', '.XXXX.', 'XXXXXX', '.XXXX.', 'XXXXXX', '..XX..', '..XX..'], '#14301f'); mk('rect', { y, width: 1920, height: 180, fill: '#0c1a12' }, s); };
+  /* s0: gancho */
+  const b0 = pscene('s0'); const u0 = ufo(b0); const be0 = beam(b0, 960, 330, 1000); gm.onFrame($('s0'), (l, i) => { u0.setAttribute('transform', `translate(${960 + Math.sin(i.time * 1.3) * 160} ${250 + Math.sin(i.time * 2.1) * 20})`); be0.setAttribute('transform', `translate(${Math.sin(i.time * 1.3) * 160} 0)`); be0.setAttribute('opacity', .2 + Math.abs(Math.sin(i.time * 4)) * .25); });
+  PX.label(b0, '2:00 AM', 1600, 140, 110, '#B6FF3B');
+  /* p1: capítulo 2 */
+  const b1 = pscene('p1'); const bd = mk('g', {}, b1); mk('rect', { x: 660, y: 250, width: 600, height: 420, rx: 40, fill: 'rgb(18 11 36 / .85)', stroke: '#B6FF3B', 'stroke-width': 10 }, bd); PX.label(bd, 'CAPÍTULO', 960, 400, 90); PX.label(bd, '2', 960, 620, 220, '#B6FF3B');
+  tl.from(bd, { opacity: 0, scale: .6, duration: .4, ease: 'back.out(1.8)', transformOrigin: '960px 460px' }, S.p1 + .2);
+  /* MAPA: captura oficial, zoom y flecha (zona rural al este de Port Gellhorn) */
+  const m = $('map'); m.style.background = '#29a9c9'; const zs = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, m);
+  const MG = mk('g', {}, zs); const sc0 = 1080 / 2805, oy = 230; mk('image', { href: 'clips/mapa-leonida.jpg', x: 0, y: oy, width: 1080, height: 3840 * sc0, preserveAspectRatio: 'none' }, MG);
+  const P = [1041 * sc0, oy + 1381 * sc0], C = [540, 980], Z = 4.5, tZ = S.map + 1.2, tA = W('aquí') - .3;
+  const ring = mk('circle', { cx: C[0], cy: C[1], r: 60, fill: 'none', stroke: '#ff4fa3', 'stroke-width': 10, opacity: 0 }, zs), ring2 = mk('circle', { cx: C[0], cy: C[1], r: 90, fill: 'none', stroke: '#B6FF3B', 'stroke-width': 12, 'stroke-dasharray': '24 14', opacity: 0 }, zs);
+  const arrow = mk('g', { opacity: 0 }, zs); PX.sprite(arrow, C[0] - 80, C[1] - 290, 20, ['..XXXX..', '..XXXX..', '..XXXX..', '..XXXX..', 'XXXXXXXX', '.XXXXXX.', '..XXXX..', '...XX...'], '#B6FF3B');
+  const lab = mk('g', { opacity: 0 }, zs); mk('rect', { x: 110, y: 1400, width: 860, height: 150, rx: 24, fill: 'rgb(18 11 36 / .9)', stroke: '#B6FF3B', 'stroke-width': 6 }, lab); PX.label(lab, 'CAMINOS RURALES · CONDADO DE KELLY', 540, 1472, 58); PX.label(lab, 'AL ESTE DE PORT GELLHORN · CERCA DEL MOTEL STARLET', 540, 1528, 36, '#3BE8FF');
+  gm.onFrame(m, (l, i) => { const t = i.time, k = gm.clamp((t - tZ) / 1.8), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, s = 1 + (Z - 1) * e;
+    const tx = P[0] + (C[0] - P[0]) * e, ty = P[1] + (C[1] - P[1]) * e; MG.setAttribute('transform', `translate(${tx - P[0] * s} ${ty - P[1] * s}) scale(${s})`);
+    const on = gm.clamp((t - tA) / .3); arrow.setAttribute('opacity', on); arrow.setAttribute('transform', `translate(0 ${-Math.abs(Math.sin(t * 5)) * 40})`);
+    ring.setAttribute('opacity', on * (1 - ((t * 1.2) % 1))); ring.setAttribute('r', 50 + ((t * 1.2) % 1) * 120); ring2.setAttribute('opacity', on); lab.setAttribute('opacity', gm.clamp((t - tA - .3) / .3)); });
+  const mt = mk('text', { x: 540, y: 1860, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 700, 'font-size': 26, fill: 'rgb(255 255 255 / .85)' }, zs); mt.textContent = 'Captura: mapa oficial de Leonida · Rockstar Games · zona aproximada';
+  /* p3: coche abandonado con luces */
+  const b3 = pscene('p3'); stars(b3); trees(b3); mk('rect', { y: 860, width: 1920, height: 60, fill: '#2a2a30' }, b3);
+  const cr = PX.sprite(b3, 760, 740, 14, ['....XXXXXX......', '...XXwwwwXX.....', 'XXXXXXXXXXXXXXXX', 'XXXXXXXXXXXXXXXX', '.kk.........kk..'], '#5a5470'); const hl = mk('path', { d: 'M990 800 L1400 740 L1400 880Z', fill: '#fff6c0', opacity: .4 }, b3);
+  const bl = mk('circle', { cx: 990, cy: 800, r: 16, fill: '#ffb030' }, b3); gm.onFrame($('p3'), (l, i) => { const on = Math.sin(i.time * 8) > 0; bl.setAttribute('opacity', on ? 1 : .2); hl.setAttribute('opacity', on ? .45 : .15); });
+  const nx = PX.label(b3, 'SI NO ESTÁ → OTRA NOCHE', 960, 300, 70, '#3BE8FF'); tl.from(nx, { opacity: 0, duration: .3 }, W('noche', 2) - .6);
+  /* p4: el rastro y el rayo */
+  const b4 = pscene('p4'); stars(b4); trees(b4, 960); const dots = Array.from({ length: 8 }, (_, k) => mk('rect', { x: 240 + k * 120, y: 900 - (k % 2) * 20, width: 20, height: 12, fill: '#ff4fa3' }, b4));
+  const pl = person(b4, '#B6FF3B'); const cone = mk('path', { d: 'M0 0 L260 -70 L260 70Z', fill: '#fff6c0', opacity: .3 }, b4);
+  const u4 = ufo(b4); u4.setAttribute('transform', 'translate(1500 230)'); u4.setAttribute('opacity', 0); const be4 = beam(b4, 1500, 300, 960, 300); be4.setAttribute('opacity', 0); const wm = person(b4, '#fff');
+  const tR = W('rayo') - .4; gm.onFrame($('p4'), (l, i) => { const t = i.time, k = gm.clamp((t - S.p4 - .3) / (tR - S.p4)); const x = 200 + k * 1000; pl.setAttribute('transform', `translate(${x} 900)`); cone.setAttribute('transform', `translate(${x + 50} 930)`);
+    dots.forEach((d, j) => d.setAttribute('opacity', (x > 240 + j * 120) ? .3 : 1)); const on = gm.clamp((t - tR) / .4); u4.setAttribute('opacity', on); be4.setAttribute('opacity', on * (.3 + Math.abs(Math.sin(t * 4)) * .2)); wm.setAttribute('opacity', on); wm.setAttribute('transform', `translate(1476 ${640 + Math.sin(t * 3) * 20})`); });
+  /* p5: el ovni vuelve, a por ti */
+  const b5 = pscene('p5'); stars(b5); trees(b5, 960); const pp = person(b5, '#B6FF3B'); const u5 = ufo(b5); const be5 = beam(b5, 960, 300, 960, 260); const fl = mk('rect', { width: 1920, height: 1080, fill: '#fff', opacity: 0 }, b5);
+  const tV = W('vuelve', 2) - .3, tT = W('ti') - .2; gm.onFrame($('p5'), (l, i) => { const t = i.time; const ux = t < tV ? 2300 : 960 + Math.max(0, 1 - (t - tV) / 1) * 1300; u5.setAttribute('transform', `translate(${ux} 230)`);
+    be5.setAttribute('opacity', t > tV + 1 ? .25 + Math.abs(Math.sin(t * 5)) * .2 : 0); const up = gm.clamp((t - tT) / 1.2); pp.setAttribute('transform', `translate(${936 - (t < tV ? (tV - t) * 120 : 0)} ${900 - up * 560})`); fl.setAttribute('opacity', gm.clamp((t - tT - .9) / .3) * (1 - gm.clamp((t - tT - 1.5) / .6))); });
+  /* p6: trofeo (gameplay de día) */
+  const b6 = pscene('p6'); const tro = mk('g', {}, b6); mk('rect', { x: 360, y: 640, width: 1200, height: 220, rx: 30, fill: 'rgb(18 11 36 / .92)', stroke: '#c98a4a', 'stroke-width': 8 }, tro);
+  PX.sprite(tro, 400, 680, 15, ['XXXXXXXXX', 'XXXXXXXXX', '.XXXXXXX.', '..XXXXX..', '....X....', '..XXXXX..'], '#c98a4a'); PX.label(tro, 'TROFEO DE BRONCE', 1080, 720, 56, '#c98a4a'); PX.label(tro, 'THE TRUTH IS OUT THERE', 1080, 810, 74, '#fff');
+  tl.from(tro, { opacity: 0, y: 120, duration: .5, ease: 'back.out(1.6)' }, W('bronce') - .3); PX.label(b6, 'DÍA 3', 1640, 150, 120, '#B6FF3B');
+
+  /* promo */
+  const pr = $('promo'); pr.style.background = 'radial-gradient(1200px 1400px at 50% 40%, #2a1a52, #0a0614 75%)';
+  pr.innerHTML = `<div style="position:absolute;left:0;right:0;top:250px;text-align:center;font:400 104px/.95 'Bebas Neue'">¿TÚ YA TE DEJASTE<br><span style="color:#B6FF3B">ABDUCIR</span>?</div>
+    `;
+  tl.from(pr.children[0], { y: 60, opacity: 0, duration: .4, ease: 'expo.out' }, S.promo + .1)
+    ;
+  
+  { const z = mk('svg', { viewBox: '0 0 1080 1920', width: 1080, height: 1920, style: 'position:absolute;inset:0' }, pr); MARK(z, 540, 860, 420); tl.from(z, { opacity: 0, scale: .6, duration: .5, ease: 'back.out(1.8)', transformOrigin: '540px 860px' }, S.promo + .2); }
+  /* subtítulos verticales palabra a palabra */
+  const ws = words.map(w => ({ text: w.word, start: w.start, end: w.end })), ph = [[]];
+  ws.forEach((w, i) => { const cur = ph.at(-1), prev = ws[i - 1];
+    if (cur.length && (cur.length === 3 || cur.map(x => x.text).join(' ').length + w.text.length > 16 || w.start - prev.end > .28 || /[.!?,:…]$/.test(prev.text) || /^¿/.test(w.text))) ph.push([]);
+    ph.at(-1).push(w); });
+  const ct = gm.timeline(null, G), els = ph.map(p => { const el = document.createElement('div'); el.className = 'vc'; el.innerHTML = '<i class="pl"></i>' + p.map(w => `<span class="w">${w.text}</span>`).join(' '); $('vcaps').append(el); return el; });
+  return document.fonts.ready.then(() => ph.forEach((p, k) => {
+    const el = els[k], sp = el.querySelectorAll('.w'), pl = el.querySelector('.pl'), nx = ph[k + 1], bx = i => ({ x: sp[i].offsetLeft, width: sp[i].offsetWidth });
+    ct.fromTo(pl, { ...bx(0), scale: .5, opacity: 0 }, { scale: 1, opacity: 1, duration: .16, ease: 'back.out(2)' }, p[0].start - .04);
+    p.forEach((w, i) => { ct.fromTo(sp[i], { opacity: 0, y: 40, scale: .6 }, { opacity: 1, y: 0, scale: 1, duration: .22, ease: 'back.out(2.4)' }, w.start - .06);
+      if (i) ct.to(pl, { ...bx(i), duration: .1, ease: 'power3.out' }, w.start - .08);
+      ct.to(sp[i], { '--hl': 1, duration: .05 }, w.start - .03).to(sp[i], { '--hl': 0, duration: .05 }, p[i + 1] ? p[i + 1].start - .08 : Math.min(w.end + .3, nx ? nx[0].start - .2 : 99)); });
+    ct.to(el, { opacity: 0, duration: .12 }, nx ? nx[0].start - .18 : p.at(-1).end + .7);
+  }));
+}));
+</script>
+</body>
+</html>

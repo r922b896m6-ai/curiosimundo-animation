@@ -1,0 +1,11 @@
+# DE LA CALLE AL RING · Episodio 1 · «300 pesos» (serie de ficción, 9:16, ~60 s)
+# rate|pitch|pausa|texto
++8%|+4Hz|0.3|Tijuana, dos de la mañana. Tengo diecisiete años… y esta noche me pagan trescientos pesos, si sigo en pie.
++4%|+3Hz|0.3|Me llamo Diego Ramírez. De día lavo coches en la Revolución. De noche, bajo a un estacionamiento donde la gente apuesta quién cae primero.
++4%|+2Hz|0.4|Mi rival: El Tanque. Veinte kilos más que yo.
++10%|+4Hz|0.5|Primer golpe. Lo veo venir… y no lo esquivo.
+-2%|+2Hz|0.4|Mi jefe siempre decía: el que no se levanta, no pelea.
++14%|+5Hz|0.3|Izquierda. Derecha. Gancho.
++4%|+3Hz|0.3|El Tanque cae. La gente grita. Y entre la multitud, un señor de traje me deja una tarjeta: Gimnasio La Frontera.
++0%|+2Hz|0.4|Esa noche gané trescientos pesos. Pero lo que me cambió la vida… fue esa tarjeta.
++6%|+4Hz|0|Continuará. ¿Quieres la segunda parte? Escríbelo en comentarios.

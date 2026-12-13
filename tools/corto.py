@@ -5,7 +5,7 @@ En el JS: W('palabra', n), S.id (inicio de escena), D (duración); band(z) da un
 import json, os, re, subprocess
 def norm(s): return re.sub(r'[^\w]', '', s.lower())
 
-def corto(d, title, libs, scenes, titles, js, promo_word, promo_title, music, tail=1.4, hits=(), final=None, theme=None, card=True):
+def corto(d, title, libs, scenes, titles, js, promo_word, promo_title, music, tail=1.4, hits=(), final=None, theme=None, card=True, extra=None):
     d = d.rstrip('/') + '/'
     words = json.load(open(d + 'voz.json'))
     def W(w, k=1):
@@ -103,6 +103,7 @@ gm.wait(fetch('voz.json').then(r => r.json()).then(words => {{
     secm = [[round(a if isinstance(a, (int, float)) else A(a), 2), round(b if isinstance(b, (int, float)) else A(b), 2), k] for a, b, k in music]
     secm[-1][1] = dur
     au = {'dur': dur, 'sec': secm, 'hits': [round(A(h) - .05, 2) for h in hits] + [0.0]}
+    if extra: au.update(extra)
     new = json.dumps(au)
     if not os.path.exists(d + 'musica.mp3') or not os.path.exists(d + 'audio.json') or open(d + 'audio.json').read() != new:
         open(d + 'audio.json', 'w').write(new)

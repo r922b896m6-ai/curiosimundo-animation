@@ -131,6 +131,23 @@ def loopnoise(t0, t1, kind):
     elif kind == 'tank': s = lp(np.sign(np.sin(2 * np.pi * 28 * t)) * .5 + rng.standard_normal(n) * .3, 300) * (1 + .3 * np.sin(2 * np.pi * 6 * t))
     else: s = lp(np.sign(np.sin(2 * np.pi * (90 + 10 * np.sin(t * .8)) * t)) * .5 + rng.standard_normal(n) * .2, 900) * .5
     X.add(s * env(n, .6, .8), t0, {'rain': .12, 'hiss': .06, 'tank': .1, 'plane': .06}[kind])
+def crowd(t0, t1, g=.1):
+    n = int((t1 - t0) * SR); t = np.arange(n) / SR
+    s = bp(rng.standard_normal(n), 250, 2600)
+    mod = np.convolve(rng.standard_normal(n // 2205 + 2), np.ones(8) / 8, 'same'); mod = np.interp(np.arange(n), np.linspace(0, n, len(mod)), mod)
+    s *= (.7 + .3 * np.tanh(mod)); X.add(s * env(n, 1.0, 1.5), t0, g, 0.)
+def cheer(at, g=.35):
+    n = int(2.2 * SR); t = np.arange(n) / SR; e = np.minimum(t / .25, 1) * np.exp(-np.maximum(t - .5, 0) * 1.6)
+    s = bp(rng.standard_normal(n), 400, 3500) * e + bp(rng.standard_normal(n), 900, 1800) * e * .6 * (1 + .3 * np.sin(2 * np.pi * 7 * t))
+    X.add(s, at, g, rng.uniform(-.2, .2))
+def ringbell(at, g=.35):
+    for k in range(3):
+        n = int(1.4 * SR); t = np.arange(n) / SR
+        s = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in [(1180, 1, 3.2), (2650, .6, 4.5), (3890, .35, 6), (5300, .2, 8)])
+        X.add(s * .5, at + k * .28, g, .1)
+for t0, t1 in A.get('crowd', []): crowd(t0, t1)
+for c in A.get('cheers', []): cheer(c)
+for b in A.get('ringbell', []): ringbell(b)
 for b in A.get('booms', []): whine(b, .05); boom(b, .45, False, rng.uniform(-.5, .5))
 for b in A.get('far', []): boom(b, .25, True, rng.uniform(-.7, .7))
 for t0, t1 in A.get('mg', []): mg(t0, t1)

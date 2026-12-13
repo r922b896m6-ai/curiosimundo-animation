@@ -1,11 +1,53 @@
-# DE LA CALLE AL RING · Episodio 1 · «300 pesos» (serie de ficción, 9:16, ~60 s)
-# rate|pitch|pausa|texto
-+8%|+4Hz|0.3|Tijuana, dos de la mañana. Tengo diecisiete años… y esta noche me pagan trescientos pesos, si sigo en pie.
-+4%|+3Hz|0.3|Me llamo Diego Ramírez. De día lavo coches en la Revolución. De noche, bajo a un estacionamiento donde la gente apuesta quién cae primero.
-+4%|+2Hz|0.4|Mi rival: El Tanque. Veinte kilos más que yo.
-+10%|+4Hz|0.5|Primer golpe. Lo veo venir… y no lo esquivo.
--2%|+2Hz|0.4|Mi jefe siempre decía: el que no se levanta, no pelea.
-+14%|+5Hz|0.3|Izquierda. Derecha. Gancho.
-+4%|+3Hz|0.3|El Tanque cae. La gente grita. Y entre la multitud, un señor de traje me deja una tarjeta: Gimnasio La Frontera.
-+0%|+2Hz|0.4|Esa noche gané trescientos pesos. Pero lo que me cambió la vida… fue esa tarjeta.
-+6%|+4Hz|0|Continuará. ¿Quieres la segunda parte? Escríbelo en comentarios.
+# DE LA CALLE AL RING · Episodio 1 · «300 pesos» (versión con diálogos, 6 rounds)
+# PERSONAJE|rate|pitch|pausa|texto
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ TANQUE=es-GT-AndresNeural
+@VOZ FLACO=es-SV-RodrigoNeural
+@VOZ CHINO=es-HN-CarlosNeural
+@VOZ LUPE=es-MX-DaliaNeural
+@VOZ BORRACHO=es-US-AlonsoNeural
+@VOZ SEÑORA=es-GT-MartaNeural
+@VOZ CHUY=es-CR-JuanNeural
+DIEGO|+8%|+4Hz|0.3|Tijuana, dos de la mañana. Tengo diecisiete años… y esta noche me pagan trescientos pesos, si sigo en pie.
+CHINO|+12%|+2Hz|0.25|¡Diego, apúrate, güey! Ya está lleno.
+DIEGO|+6%|+4Hz|0.2|¿Cuánto apostaron?
+CHINO|+10%|+2Hz|0.4|Todos van con El Tanque. Tú pagas diez a uno.
+DIEGO|+4%|+3Hz|0.4|El ring eran cuatro postes chuecos, unas cuerdas de tendedero y una lona llena de manchas.
+FLACO|+14%|+6Hz|0.2|¡Damas y caballeros! ¡En esta esquina, noventa kilos de puro concreto… El Tanque!
+BORRACHO|+10%|-2Hz|0.2|¡Tanque, Tanque, Tanque!
+FLACO|+14%|+6Hz|0.2|¡Y en esta otra… un morro flaco de la Revolución… Diego Ramírez!
+BORRACHO|+10%|-2Hz|0.15|¡Te van a matar, flaco!
+LUPE|+10%|+4Hz|0.3|¡Vamos, Diego, tú puedes!
+TANQUE|-6%|-14Hz|0.4|Vete a tu casa, niño. Todavía estás a tiempo.
+FLACO|+16%|+8Hz|1.0|¡Round uno!
+DIEGO|+10%|+4Hz|1.2|Primer golpe. Lo vi venir… y no lo esquivé.
+FLACO|+12%|+6Hz|0.25|¡Uno! ¡Dos! ¡Tres!
+DIEGO|-2%|+2Hz|0.3|Mi jefe siempre decía: el que no se levanta, no pelea.
+SEÑORA|+10%|+4Hz|0.4|¡Se levantó! ¡El chamaco se levantó!
+FLACO|+16%|+8Hz|0.8|¡Round dos!
+CHINO|+14%|+2Hz|0.3|¡Muévete, güey! ¡No te quedes parado!
+DIEGO|+8%|+3Hz|2.2|Así que me moví. A la izquierda, a la derecha… El Tanque pegaba al aire.
+BORRACHO|+10%|-2Hz|0.4|¡Pégale, Tanque! ¡No está bailando, eh!
+FLACO|+16%|+8Hz|0.8|¡Round tres!
+TANQUE|-4%|-14Hz|0.3|¿Eso es todo, niño?
+DIEGO|+8%|+3Hz|1.6|Me arrinconó contra las cuerdas… y las cuerdas casi no aguantan.
+LUPE|+12%|+5Hz|0.4|¡Sal de ahí, Diego!
+FLACO|+16%|+8Hz|0.6|¡Round cuatro!
+CHINO|+8%|+2Hz|0.3|Está cansado. Mira cómo respira. Trabájale el cuerpo.
+DIEGO|+6%|+3Hz|1.0|Tenía razón. El Tanque ya no levantaba los brazos.
+FLACO|+16%|+8Hz|0.8|¡Round cinco!
+DIEGO|+8%|+3Hz|1.2|Gancho al hígado. Otro. Y otro.
+SEÑORA|+12%|+4Hz|0.3|¡Ay, se rompió la cuerda!
+FLACO|+14%|+6Hz|2.0|¡Sigan, sigan, que esto no para!
+FLACO|+16%|+8Hz|0.8|¡Último round!
+TANQUE|-4%|-14Hz|0.3|Ya te cansaste, ¿verdad?
+DIEGO|+4%|+3Hz|1.2|No. Ya me había cansado mucho antes.
+DIEGO|+14%|+5Hz|1.0|Izquierda. Derecha. Gancho.
+FLACO|+16%|+8Hz|0.2|¡Se cayó el Tanque! ¡No lo puedo creer!
+FLACO|+14%|+6Hz|0.3|¡Ocho! ¡Nueve! ¡Diez!
+LUPE|+12%|+6Hz|1.2|¡Ganó el flaco! ¡Ganó!
+CHUY|-8%|-10Hz|0.3|Muchacho. Pegas como mula, pero te mueves como pato. Ven mañana a las seis.
+DIEGO|+4%|+3Hz|0.3|¿Y usted quién es?
+CHUY|-8%|-10Hz|0.5|Alguien que ha visto caer a muchos como tú… y a casi ninguno levantarse.
+DIEGO|+0%|+2Hz|0.4|Esa noche gané trescientos pesos. Pero lo que me cambió la vida… fue esa tarjeta.
+DIEGO|+6%|+4Hz|0|Continuará. ¿Quieres la segunda parte? Escríbelo en comentarios.

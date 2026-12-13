@@ -1,5 +1,5 @@
 # Hopecore · Día 1 (análisis de una frase). Filipenses 4:13, Reina-Valera 1909 (dominio público).
-@VOZ LOQ=es-ES-AlvaroNeural
+@VOZ LOQ=es-MX-JorgeNeural
 LOQ|+6%|+0Hz|0.8|Día uno publicando frases de la Biblia.
 LOQ|-4%|-2Hz|1.0|Filipenses, cuatro, trece: Todo lo puedo en Cristo que me fortalece.
 LOQ|+4%|+0Hz|0.5|Mucha gente la usa como si dijera: puedo lograr cualquier cosa que me proponga. Pero no dice eso.

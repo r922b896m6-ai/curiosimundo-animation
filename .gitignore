@@ -1,2 +1,6 @@
 .gm-parts/
 __pycache__/
+series/boxeo-tijuana/anime-ep02/out/c*.mp4
+series/boxeo-tijuana/anime-ep02/out/ep02_anime.mp4
+series/boxeo-tijuana/anime-ep02/out/.gm-parts/
+series/boxeo-tijuana/anime-ep02/out/*.log

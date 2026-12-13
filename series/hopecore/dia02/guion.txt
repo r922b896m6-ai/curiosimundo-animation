@@ -1,0 +1,9 @@
+# Hopecore · Día 2 (análisis de una frase). Josué 1:9, Reina-Valera 1909 (dominio público).
+@VOZ LOQ=es-MX-JorgeNeural
+LOQ|+6%|+0Hz|0.8|Día dos publicando frases de la Biblia.
+LOQ|-4%|-2Hz|1.0|Josué, uno, nueve: Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.
+LOQ|+4%|+0Hz|0.5|Moisés acababa de morir, y Josué tenía que guiar a todo un pueblo sin él.
+LOQ|+4%|+0Hz|0.5|Fíjate que no dice: te pido. Dice: te mando. Ser valiente no era una opción, era una orden.
+LOQ|+4%|+0Hz|0.5|Y no le promete que no va a sentir miedo. Le dice que no se deje vencer por él.
+LOQ|+4%|+0Hz|0.6|La razón no es que Josué fuera fuerte. Es que no iba a estar solo, en ningún lugar.
+LOQ|+0%|-2Hz|3.2|Así que si hoy te toca dar un paso que te da miedo… dalo. No lo das solo.

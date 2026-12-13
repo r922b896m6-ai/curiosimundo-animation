@@ -1,0 +1,9 @@
+# Hopecore · Día 1 (análisis de una frase). Filipenses 4:13, Reina-Valera 1909 (dominio público).
+@VOZ LOQ=es-ES-AlvaroNeural
+LOQ|+6%|+0Hz|0.8|Día uno publicando frases de la Biblia.
+LOQ|-4%|-2Hz|1.0|Filipenses, cuatro, trece: Todo lo puedo en Cristo que me fortalece.
+LOQ|+4%|+0Hz|0.5|Mucha gente la usa como si dijera: puedo lograr cualquier cosa que me proponga. Pero no dice eso.
+LOQ|+4%|+0Hz|0.5|Pablo la escribió estando preso. Y justo antes dice que aprendió a estar contento con poco y con mucho, con hambre y con comida.
+LOQ|+4%|+0Hz|0.6|Ese "todo" no significa ganar siempre. Significa aguantar cualquier temporada sin rendirte.
+LOQ|+4%|+0Hz|0.6|Y la fuerza no sale de ti. Viene de Cristo. Por eso no se acaba cuando tú te cansas.
+LOQ|+0%|-2Hz|2.2|Así que si hoy te toca perder, esperar o empezar de cero… también eso lo puedes atravesar.

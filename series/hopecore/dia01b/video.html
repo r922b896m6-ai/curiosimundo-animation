@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Hopecore · Día 1 · análisis de Filipenses 4:13 (Reina-Valera 1909, dominio público). 9:16 -->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="46">
+<head>
+<style>
+body{margin:0;background:#000;overflow:hidden;color:#fff}
+.frame{position:absolute;left:70px;top:430px;width:940px;height:940px;border-radius:70px;overflow:hidden}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame:after{content:"";position:absolute;inset:0;border-radius:70px;box-shadow:inset 0 0 50px 26px #000;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 42%,rgba(0,0,0,0) 70%,rgba(0,0,0,.45) 100%)}
+#txt{position:absolute;left:70px;top:430px;width:940px;height:940px;z-index:5}
+#w{position:absolute;left:0;right:0;bottom:120px;text-align:center;font:800 76px Inter;letter-spacing:-.01em;text-shadow:0 3px 18px rgba(0,0,0,.85)}
+.em{position:absolute;left:70px;right:60px;top:80px;opacity:0}
+.em .a{font:400 96px/1 'Playfair Display';text-shadow:0 2px 8px rgba(0,0,0,.95),0 3px 24px rgba(0,0,0,.8)}
+.em .b{font:italic 600 92px/1.05 'Playfair Display';color:#ffe14a;margin-top:6px;text-shadow:0 2px 8px rgba(0,0,0,.95),0 0 22px rgba(255,214,60,.7),0 0 60px rgba(255,190,40,.35)}
+.em.r{text-align:right}
+#ref{position:absolute;left:0;right:0;top:1420px;text-align:center;font:600 34px Inter;letter-spacing:.38em;color:#ffe14a;opacity:0;text-shadow:0 0 18px rgba(255,214,60,.6)}
+#grain{position:absolute;inset:0;z-index:8;pointer-events:none;opacity:.1;mix-blend-mode:overlay}
+</style>
+</head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.45" data-duck="0.55" data-fade-in="1.5" data-fade-out="2.5"></audio>
+<section class="scene" data-start="0" data-duration="9.7" data-exit="fade" data-exit-duration="0.6"><div class="frame"><video src="clips/flores.mp4" muted loop></video></div></section>
+<section class="scene" data-start="9.3" data-duration="7.2" data-enter="fade" data-enter-duration="0.6" data-exit="fade" data-exit-duration="0.6"><div class="frame"><video src="clips/trigo.mp4" muted loop></video></div></section>
+<section class="scene" data-start="16.1" data-duration="8.5" data-enter="fade" data-enter-duration="0.6" data-exit="fade" data-exit-duration="0.6"><div class="frame"><video src="clips/fiordo.mp4" muted loop></video></div></section>
+<section class="scene" data-start="24.2" data-duration="7.2" data-enter="fade" data-enter-duration="0.6" data-exit="fade" data-exit-duration="0.6"><div class="frame"><video src="clips/cielo.mp4" muted loop></video></div></section>
+<section class="scene" data-start="31" data-duration="15" data-enter="fade" data-enter-duration="0.6"><div class="frame"><video src="clips/atardecer.mp4" muted loop></video></div></section>
+<div id="txt"><div id="w"></div></div>
+<div id="ref">filipenses 4:13</div>
+<svg id="grain" viewBox="0 0 1080 1920"><filter id="gn"><feTurbulence id="gt" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#gn)"/></svg>
+<script>
+gm.wait(Promise.all([fetch('voz.json').then(r => r.json()), fetch('lineas.json').then(r => r.json())]).then(([W, L]) => {
+  const $ = id => document.getElementById(id), lineOf = w => L.findIndex(l => w.start >= l.start - .05 && w.end <= l.end + .1);
+  // frases destacadas: [línea, palabra que la dispara, renglón blanco, renglón dorado, alineación]
+  const EM = [[0, 'Día', 'día 1', 'frases de la biblia', 'l'], [1, 'Todo', 'todo lo puedo', 'en Cristo', 'l'], [2, 'Pero', 'pero no', 'dice eso', 'r'],
+    [3, 'preso', 'la escribió', 'en prisión', 'l'], [3, 'contento', 'contento con poco', 'y con mucho', 'r'], [4, 'aguantar', 'aguantar', 'sin rendirte', 'l'],
+    [5, 'Viene', 'viene', 'de Cristo', 'r'], [6, 'atravesar', 'también eso', 'lo puedes atravesar', 'l']];
+  const ems = EM.map(([li, wd, a, b, al]) => { const w = W.find(x => lineOf(x) === li && x.word.replace(/[^\wáéíóúñ]/gi, '').startsWith(wd));
+    const d = document.createElement('div'); d.className = 'em' + (al === 'r' ? ' r' : ''); d.innerHTML = `<div class="a">${a}</div><div class="b">${b}</div>`; $('txt').append(d);
+    return { t: w.start - .1, e: w.start + 2.0, d }; });
+  gm.onFrame(document.body, (l, i) => { const t = i.time;
+    let on = null; ems.forEach(m => { const o = t < m.t || t > m.e ? 0 : Math.min(1, (t - m.t) / .25) * Math.min(1, (m.e - t) / .3); m.d.style.opacity = o;
+      m.d.style.transform = `translateY(${(1 - Math.min(1, (t - m.t) / .3)) * 24}px)`; if (o > .5) on = m; });
+    const w = W.find(x => t >= x.start - .03 && t < x.end + .12), el = $('w');
+    if (w && !on) { el.textContent = w.word.replace(/[«»"]/g, '').toLowerCase().replace(/^\w/, c => c); el.style.opacity = 1; const k = Math.min(1, (t - w.start + .03) / .1); el.style.transform = `scale(${1.12 - .12 * k})`; }
+    else el.style.opacity = 0;
+    const rf = $('ref'); rf.style.opacity = t > 3.4 && t < 9.2 ? Math.min(1, (t - 3.4) / .4) * Math.min(1, (9.2 - t) / .4) : 0;
+    document.querySelectorAll('.frame video').forEach(v => v.style.transform = `scale(${1.03 + .025 * Math.sin(t * .17)})`);
+    $('gt').setAttribute('seed', Math.floor(t * 12) % 40);
+  });
+}));
+</script>
+</body>
+</html>

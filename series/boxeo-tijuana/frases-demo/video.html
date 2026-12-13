@@ -1,0 +1,37 @@
+<!doctype html>
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="38.2">
+<head><style>
+body{margin:0;background:#000;overflow:hidden}
+#grade{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+#flash{position:absolute;inset:0;z-index:4;background:#fff;opacity:0}
+.wd{position:absolute;left:0;right:0;z-index:3;text-align:center;color:#fff;text-transform:uppercase;line-height:.92;opacity:0;
+  text-shadow:0 0 2px #000,0 6px 0 rgba(0,0,0,.55),0 10px 40px rgba(0,0,0,.8);white-space:nowrap}
+.wd.a{font:italic 900 216px 'Playfair Display',serif;letter-spacing:-.01em}
+.wd.b{font:italic 900 205px Inter,sans-serif;letter-spacing:-.04em}
+</style></head>
+<body>
+
+<section class="scene" id="c0" data-start="0.0" data-duration="11.1"><video src="clips/chuy_cartero.mp4" data-from="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>
+<section class="scene" id="c1" data-start="11.1" data-duration="7.4"><video src="clips/chuy_esperar.mp4" data-from="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>
+<section class="scene" id="c2" data-start="18.5" data-duration="13.5"><video src="clips/diego_golpe.mp4" data-from="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>
+<section class="scene" id="c3" data-start="32.0" data-duration="6.2"><video src="clips/diego_hambre.mp4" data-from="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>
+<div id="grade"></div><div id="flash"></div>
+<script>
+const GR = [{"t": 0.444, "e": 1.182, "txt": "El boxeo", "clip": 0, "h": 1.197}, {"t": 1.197, "e": 1.596, "txt": "no se", "clip": 0, "h": 1.611}, {"t": 1.611, "e": 1.95, "txt": "pega", "clip": 0, "h": 1.965}, {"t": 1.965, "e": 2.305, "txt": "con el", "clip": 0, "h": 2.32}, {"t": 2.32, "e": 2.778, "txt": "puño.", "clip": 0, "h": 3.806}, {"t": 3.806, "e": 4.411, "txt": "Se pega", "clip": 0, "h": 4.426}, {"t": 4.426, "e": 4.825, "txt": "con los", "clip": 0, "h": 4.839}, {"t": 4.839, "e": 5.282, "txt": "pies,", "clip": 0, "h": 5.563}, {"t": 5.563, "e": 5.873, "txt": "con la", "clip": 0, "h": 5.888}, {"t": 5.888, "e": 6.42, "txt": "cadera,", "clip": 0, "h": 6.715}, {"t": 6.715, "e": 7.084, "txt": "con el", "clip": 0, "h": 7.099}, {"t": 7.099, "e": 7.557, "txt": "alma.", "clip": 0, "h": 8.576}, {"t": 8.576, "e": 9.196, "txt": "El puño", "clip": 0, "h": 9.211}, {"t": 9.211, "e": 9.61, "txt": "solo", "clip": 0, "h": 9.624}, {"t": 9.624, "e": 9.935, "txt": "es el", "clip": 0, "h": 9.949}, {"t": 9.949, "e": 10.57, "txt": "cartero.", "clip": 0, "h": 11.07}, {"t": 11.541, "e": 11.969, "txt": "Deja", "clip": 1, "h": 11.984}, {"t": 11.984, "e": 13.003, "txt": "de perseguirlo.", "clip": 1, "h": 14.031}, {"t": 14.031, "e": 14.459, "txt": "Él no", "clip": 1, "h": 14.474}, {"t": 14.474, "e": 14.828, "txt": "te va", "clip": 1, "h": 14.843}, {"t": 14.843, "e": 15.552, "txt": "a esperar.", "clip": 1, "h": 16.571}, {"t": 16.571, "e": 17.014, "txt": "Haz que", "clip": 1, "h": 17.029}, {"t": 17.029, "e": 17.531, "txt": "él venga", "clip": 1, "h": 17.546}, {"t": 17.546, "e": 17.944, "txt": "a ti.", "clip": 1, "h": 18.444}, {"t": 18.92, "e": 19.238, "txt": "Y por", "clip": 2, "h": 19.25}, {"t": 19.25, "e": 19.58, "txt": "primera", "clip": 2, "h": 19.592}, {"t": 19.592, "e": 19.863, "txt": "vez…", "clip": 2, "h": 20.099}, {"t": 20.099, "e": 20.512, "txt": "sentí", "clip": 2, "h": 20.523}, {"t": 20.523, "e": 20.771, "txt": "que el", "clip": 2, "h": 20.783}, {"t": 20.783, "e": 21.101, "txt": "golpe", "clip": 2, "h": 21.113}, {"t": 21.113, "e": 21.691, "txt": "no salía", "clip": 2, "h": 21.703}, {"t": 21.703, "e": 21.927, "txt": "de mi", "clip": 2, "h": 21.939}, {"t": 21.939, "e": 22.34, "txt": "brazo.", "clip": 2, "h": 23.15}, {"t": 23.15, "e": 23.575, "txt": "Salía", "clip": 2, "h": 23.587}, {"t": 23.587, "e": 23.893, "txt": "de mis", "clip": 2, "h": 23.905}, {"t": 23.905, "e": 24.235, "txt": "pies,", "clip": 2, "h": 24.495}, {"t": 24.495, "e": 24.707, "txt": "de mi", "clip": 2, "h": 24.719}, {"t": 24.719, "e": 25.108, "txt": "cadera…", "clip": 2, "h": 25.379}, {"t": 25.379, "e": 25.768, "txt": "de todo", "clip": 2, "h": 25.78}, {"t": 25.78, "e": 26.004, "txt": "lo que", "clip": 2, "h": 26.016}, {"t": 26.016, "e": 26.275, "txt": "había", "clip": 2, "h": 26.287}, {"t": 26.287, "e": 26.83, "txt": "cargado.", "clip": 2, "h": 28.43}, {"t": 30.333, "e": 30.915, "txt": "Uppercut.", "clip": 2, "h": 31.415}, {"t": 32.161, "e": 32.725, "txt": "un mes.", "clip": 3, "h": 33.571}, {"t": 33.571, "e": 33.902, "txt": "Y por", "clip": 3, "h": 33.914}, {"t": 33.914, "e": 34.269, "txt": "primera", "clip": 3, "h": 34.282}, {"t": 34.282, "e": 34.612, "txt": "vez…", "clip": 3, "h": 34.858}, {"t": 34.858, "e": 35.434, "txt": "no tenía", "clip": 3, "h": 35.446}, {"t": 35.446, "e": 35.862, "txt": "miedo.", "clip": 3, "h": 36.708}, {"t": 36.708, "e": 37.112, "txt": "Tenía", "clip": 3, "h": 37.125}, {"t": 37.125, "e": 37.505, "txt": "hambre.", "clip": 3, "h": 38.005}], CUTS = [11.1, 18.5, 32.0], H = 1080;
+const els = GR.map((g, i) => { const e = document.createElement('div'); e.className = 'wd ' + (i % 3 === 2 ? 'b' : (g.txt.length > 9 ? 'b' : 'a'));
+  e.textContent = g.txt; const top = [.14, .5, .62, .3][i % 4]; e.style.top = (top * H) + 'px'; document.body.append(e); return e; });
+gm.onFrame(document.body, (l, i) => { const t = i.time;
+  GR.forEach((g, k) => { const e = els[k], a = t - g.t, on = t >= g.t && t < g.h;
+    if (!on) { e.style.opacity = 0; return; }
+    const kin = Math.min(1, a / .12), out = Math.max(0, Math.min(1, (t - (g.h - .12)) / .12));
+    const sc = 1.35 - .35 * kin + Math.min(.06, a * .03), sk = (k % 2 ? -1 : 1) * 2;
+    e.style.opacity = kin * (1 - out); e.style.filter = `blur(${(1 - kin) * 10}px)`;
+    const fit = Math.min(1, (1920 * .92) / Math.max(1, e.scrollWidth));
+    e.style.transform = `scale(${sc * fit}) skewX(${sk}deg) translateX(${Math.sin(k * 3.1) * 14}px)`; });
+  const c = CUTS.find(x => t >= x && t < x + .12); document.getElementById('flash').style.opacity = c != null ? (1 - (t - c) / .12) * .85 : 0;
+  const lastCut = [0, ...CUTS].filter(x => x <= t).pop(), p = t - lastCut;
+  document.querySelectorAll('section video').forEach(v => v.style.transform = `scale(${1.06 + Math.exp(-p * 6) * .08 + p * .004})`);
+});
+</script>
+</body>
+</html>

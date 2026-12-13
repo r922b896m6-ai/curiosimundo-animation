@@ -4,3 +4,5 @@ series/boxeo-tijuana/anime-ep02/out/c*.mp4
 series/boxeo-tijuana/anime-ep02/out/ep02_anime.mp4
 series/boxeo-tijuana/anime-ep02/out/.gm-parts/
 series/boxeo-tijuana/anime-ep02/out/*.log
+series/boxeo-tijuana/*/snapshots/
+series/boxeo-tijuana/*/*/snapshots/

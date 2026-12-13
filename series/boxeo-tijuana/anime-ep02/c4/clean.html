@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- De la calle al ring · Episodio 2 (anime) · bloque c4 -->
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="168.09">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/cm.js"></script><script src="lib/anime.js"></script><script src="lib/animeshots.js"></script>
+<style>body{background:#000} .cap{top:930px} #bars:before,#bars:after{content:"";position:absolute;left:0;right:0;height:46px;background:#000;z-index:7} #bars:before{top:0} #bars:after{bottom:0}
+#spk{position:absolute;left:50%;transform:translateX(-50%);top:862px;padding:6px 26px;background:rgba(0,0,0,.85);border-radius:8px;z-index:9;text-align:center;font:800 30px Inter;letter-spacing:.14em;text-shadow:0 3px 12px #000;opacity:0}#caps,#spk{display:none!important}</style></head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.45" data-duck="0.4" data-fade-out="1"></audio>
+<audio src="sfx.mp3" data-volume="0.6"></audio>
+<section class="scene" id="sh0" data-start="0" data-duration="7.07"></section>
+<section class="scene" id="sh1" data-start="7.03" data-duration="7.99"></section>
+<section class="scene" id="sh2" data-start="14.98" data-duration="8.21"></section>
+<section class="scene" id="sh3" data-start="23.15" data-duration="6.54"></section>
+<section class="scene" id="sh4" data-start="29.65" data-duration="4.86"></section>
+<section class="scene" id="sh5" data-start="34.47" data-duration="4.92"></section>
+<section class="scene" id="sh6" data-start="39.35" data-duration="7.43"></section>
+<section class="scene" id="sh7" data-start="46.74" data-duration="11.03"></section>
+<section class="scene" id="sh8" data-start="57.73" data-duration="8.0"></section>
+<section class="scene" id="sh9" data-start="65.69" data-duration="1.79"></section>
+<section class="scene" id="sh10" data-start="67.44" data-duration="11.17"></section>
+<section class="scene" id="sh11" data-start="78.57" data-duration="9.04"></section>
+<section class="scene" id="sh12" data-start="87.57" data-duration="5.93"></section>
+<section class="scene" id="sh13" data-start="93.46" data-duration="3.65"></section>
+<section class="scene" id="sh14" data-start="97.07" data-duration="8.1"></section>
+<section class="scene" id="sh15" data-start="105.13" data-duration="3.6"></section>
+<section class="scene" id="sh16" data-start="108.69" data-duration="3.14"></section>
+<section class="scene" id="sh17" data-start="111.79" data-duration="4.05"></section>
+<section class="scene" id="sh18" data-start="115.8" data-duration="4.26"></section>
+<section class="scene" id="sh19" data-start="120.02" data-duration="5.04"></section>
+<section class="scene" id="sh20" data-start="125.02" data-duration="6.26"></section>
+<section class="scene" id="sh21" data-start="131.24" data-duration="1.14"></section>
+<section class="scene" id="sh22" data-start="132.34" data-duration="1.36"></section>
+<section class="scene" id="sh23" data-start="133.66" data-duration="3.42"></section>
+<section class="scene" id="sh24" data-start="137.04" data-duration="3.89"></section>
+<section class="scene" id="sh25" data-start="140.89" data-duration="4.87"></section>
+<section class="scene" id="sh26" data-start="145.72" data-duration="5.03"></section>
+<section class="scene" id="sh27" data-start="150.71" data-duration="8.41"></section>
+<section class="scene" id="sh28" data-start="159.08" data-duration="9.05"></section>
+<div id="bars"></div><div id="spk"></div><div id="caps"></div>
+<script>
+const LT = [[0.3, 4.862, "DIEGO"], [7.032, 13.685, "RAYO"], [14.985, 20.54, "CHUY"], [23.15, 30.115, "DIEGO"], [34.465, 38.046, "MORRO"], [39.346, 44.126, "RAYO"], [46.736, 53.381, "DIEGO"], [57.731, 64.394, "CHUY"], [65.694, 66.348, "DIEGO"], [67.438, 75.312, "CHUY"], [78.572, 89.106, "DIEGO"], [93.456, 94.898, "RAYO"], [97.068, 101.874, "DIEGO"], [105.134, 106.947, "TOÑO"], [108.687, 112.541, "DIEGO"], [115.801, 117.853, "MORRO"], [120.023, 128.18, "DIEGO"], [131.44, 132.265, "DIEGO"], [137.045, 138.276, "TOÑO"], [140.886, 143.546, "CHUY"], [145.716, 148.101, "RAYO"], [150.711, 155.824, "DIEGO"], [159.084, 163.826, "RAYO"]];
+gm.wait(fetch('voz.json').then(r => r.json()).then(words => {
+  const tl = gm.timeline(null, { global: true }), $ = id => document.getElementById(id);
+  SH.est($('sh0'), { tl, LT, t0: 0, t1: 7.03 }, {"bg": "ring", "txt": "DOS MESES DESPUÉS", "sub": "SPARRING · 3 ROUNDS"});
+  SH.face($('sh1'), { tl, LT, t0: 7.03, t1: 14.98 }, {"who": "rayo", "expr": "smirk", "bg": "ring", "rim": "blue"});
+  SH.face($('sh2'), { tl, LT, t0: 14.98, t1: 23.15 }, {"who": "chuy", "expr": "calm", "bg": "ring"});
+  SH.fight($('sh3'), { tl, LT, t0: 23.15, t1: 29.65 }, {"ev": [{"who": "B", "type": "jab", "t": 23.65, "hit": true, "d": 0.25}, {"who": "B", "type": "jab", "t": 24.15, "hit": true, "d": 0.25}, {"who": "B", "type": "cross", "t": 24.65, "hit": true, "d": 0.3}, {"who": "A", "type": "cross", "t": 26.15, "hit": false, "d": 0.3}, {"who": "B", "type": "jab", "t": 27.15, "hit": true, "d": 0.25}, {"who": "B", "type": "jab", "t": 27.55, "hit": true, "d": 0.25}, {"who": "B", "type": "cross", "t": 27.95, "hit": true, "d": 0.3}], "speed": true});
+  SH.impact($('sh4'), { tl, LT, t0: 29.65, t1: 34.47 }, {"sfx": "¡ZAS!", "col": "#2a5ad8"});
+  SH.panels($('sh5'), { tl, LT, t0: 34.47, t1: 39.35 }, {"list": [["morro", "shock", null], ["rayo", "smirk", "blue"]]});
+  SH.face($('sh6'), { tl, LT, t0: 39.35, t1: 46.74 }, {"who": "rayo", "expr": "smirk", "bg": "blue", "rim": "blue", "speed": true});
+  SH.fight($('sh7'), { tl, LT, t0: 46.74, t1: 57.73 }, {"ev": [{"who": "A", "type": "cross", "t": 47.24, "hit": false, "d": 0.3}, {"who": "B", "type": "dodge", "t": 47.19, "hit": false, "d": 0.4}, {"who": "A", "type": "hook", "t": 48.74, "hit": false, "d": 0.3}, {"who": "B", "type": "dodge", "t": 48.69, "hit": false, "d": 0.4}, {"who": "B", "type": "jab", "t": 49.74, "hit": true, "d": 0.25}, {"who": "A", "type": "cross", "t": 50.94, "hit": false, "d": 0.3}, {"who": "B", "type": "dodge", "t": 50.84, "hit": false, "d": 0.4}, {"who": "B", "type": "cross", "t": 52.14, "hit": true, "d": 0.3}]});
+  SH.face($('sh8'), { tl, LT, t0: 57.73, t1: 65.69 }, {"who": "chuy", "expr": "grit", "bg": "ring"});
+  SH.face($('sh9'), { tl, LT, t0: 65.69, t1: 67.44 }, {"who": "diego", "expr": "pain", "bg": "ring", "rim": "red"});
+  SH.face($('sh10'), { tl, LT, t0: 67.44, t1: 78.57 }, {"who": "chuy", "expr": "calm", "bg": "void", "speed": true});
+  SH.fight($('sh11'), { tl, LT, t0: 78.57, t1: 87.57 }, {"ev": [{"who": "A", "type": "weave", "t": 79.57, "hit": false, "d": 9}, {"who": "B", "type": "jab", "t": 80.57, "hit": false, "d": 0.25}, {"who": "B", "type": "cross", "t": 81.77, "hit": false, "d": 0.3}, {"who": "B", "type": "jab", "t": 83.17, "hit": false, "d": 0.25}, {"who": "B", "type": "hook", "t": 84.57, "hit": false, "d": 0.3}, {"who": "B", "type": "cross", "t": 86.07, "hit": false, "d": 0.3}], "speed": false});
+  SH.eye($('sh12'), { tl, LT, t0: 87.57, t1: 93.46 }, {"glow": "red"});
+  SH.face($('sh13'), { tl, LT, t0: 93.46, t1: 97.07 }, {"who": "rayo", "expr": "rage", "bg": "blue", "rim": "blue", "speed": true});
+  SH.fight($('sh14'), { tl, LT, t0: 97.07, t1: 105.13 }, {"close": true, "ev": [{"who": "B", "type": "cross", "t": 99.07, "hit": false, "d": 0.35}, {"who": "A", "type": "dodge", "t": 98.97, "hit": false, "d": 0.6}, {"who": "A", "type": "weave", "t": 97.07, "hit": false, "d": 4}]});
+  SH.face($('sh15'), { tl, LT, t0: 105.13, t1: 108.69 }, {"who": "toño", "expr": "grit", "bg": "ring", "speed": true});
+  SH.fight($('sh16'), { tl, LT, t0: 108.69, t1: 111.79 }, {"close": true, "speed": true, "ev": [{"who": "A", "type": "dodge", "t": 108.89, "hit": false, "d": 0.7}, {"who": "A", "type": "body", "t": 111.29, "hit": true, "d": 0.4}]});
+  SH.impact($('sh17'), { tl, LT, t0: 111.79, t1: 115.8 }, {"sfx": "¡HÍGADO!"});
+  SH.panels($('sh18'), { tl, LT, t0: 115.8, t1: 120.02 }, {"list": [["morro", "shock", null], ["rayo", "pain", "blue"]]});
+  SH.face($('sh19'), { tl, LT, t0: 120.02, t1: 125.02 }, {"who": "diego", "expr": "rage", "bg": "red", "rim": "red", "speed": "red", "ht": true});
+  SH.eye($('sh20'), { tl, LT, t0: 125.02, t1: 131.24 }, {"glow": "red"});
+  SH.fist($('sh21'), { tl, LT, t0: 131.24, t1: 132.34 }, {"sfx": "¡UPPERCUT!"});
+  SH.impact($('sh22'), { tl, LT, t0: 132.34, t1: 133.66 }, {"sfx": "¡BOOM!"});
+  SH.fight($('sh23'), { tl, LT, t0: 133.66, t1: 137.04 }, {"ev": [{"who": "A", "type": "upper", "t": 133.66, "hit": false, "d": 0.6}, {"who": "B", "type": "down", "t": 133.86, "hit": false, "d": 0.5}]});
+  SH.panels($('sh24'), { tl, LT, t0: 137.04, t1: 140.89 }, {"list": [["toño", "shock", null], ["morro", "shock", null], ["chuy", "grit", null]]});
+  SH.face($('sh25'), { tl, LT, t0: 140.89, t1: 145.72 }, {"who": "chuy", "expr": "grit", "bg": "ring"});
+  SH.face($('sh26'), { tl, LT, t0: 145.72, t1: 150.71 }, {"who": "rayo", "expr": "pain", "bg": "ring", "rim": "blue"});
+  SH.face($('sh27'), { tl, LT, t0: 150.71, t1: 159.08 }, {"who": "diego", "expr": "calm", "bg": "ring", "rim": "red"});
+  SH.two($('sh28'), { tl, LT, t0: 159.08, t1: 168.09 }, {"a": "diego", "b": "rayo", "ea": "calm", "eb": "smirk", "bg": "ring", "ra": "red", "rb": "blue"});
+  const NAMES = { DIEGO: ['DIEGO', '#ff5a5a'], CHUY: ['DON CHUY', '#e8e2d0'], RAYO: ['RAYO SALAZAR', '#7fd6ff'], ROSA: ['ROSA · SU MADRE', '#ff9ac6'], MORRO: ['EL MORRO', '#8ad04a'], 'TOÑO': ['TOÑO', '#ffb030'], NARRA: ['NARRADOR', '#bbbbbb'] };
+  gm.onFrame(document.body, (l, i) => { const ln = LT.find(x => i.time >= x[0] - .05 && i.time <= x[1] + .1), el = $('spk'); if (ln) { el.textContent = NAMES[ln[2]][0]; el.style.color = NAMES[ln[2]][1]; el.style.opacity = 1; } else el.style.opacity = 0; });
+  return CM.captions(words, 0);
+}));
+</script>
+</body>
+</html>

@@ -6,3 +6,6 @@ series/boxeo-tijuana/anime-ep02/out/.gm-parts/
 series/boxeo-tijuana/anime-ep02/out/*.log
 series/boxeo-tijuana/*/snapshots/
 series/boxeo-tijuana/*/*/snapshots/
+series/edits/*/clips/
+series/edits/*/out/
+series/edits/*/snapshots/

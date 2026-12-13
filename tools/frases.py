@@ -7,6 +7,7 @@ spec.json:
   "clips": [ { "src": "clips/a.mp4", "in": 0, "out": 8.5,
                "words": [["Jamás", 0.4, 0.8], ...]        # tiempos relativos al inicio del clip (in)
                ó "lines": [["Jamás seré el campeón", 0.4, 2.6], ...]  # se reparte por sílabas aprox.
+               "zoom": 1.19 para tapar barras negras (letterbox) del clip,
                ó nada: se transcribe solo con faster-whisper ("lang": "es" en el spec; sirve para doblajes latinos)
              } ] }
 """
@@ -49,7 +50,7 @@ def build(spec_path):
         for g in groups(words):
             g['t'] = round(t + g['t'], 3); g['e'] = round(t + g['e'], 3); g['clip'] = k; G.append(g)
         secs.append(f'<section class="scene" id="c{k}" data-start="{round(t, 3)}" data-duration="{dur}">'
-                    f'<video src="{c["src"]}" data-from="{c["in"]}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>')
+                    f'<video src="{c["src"]}" data-from="{c["in"]}" data-zoom="{c.get("zoom", 1)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></section>')
         c['_t'] = t; t += dur
     total = round(t, 3)
     # cada grupo dura hasta que empieza el siguiente del mismo clip (máx 1.6 s después de su última palabra)
@@ -88,7 +89,7 @@ gm.onFrame(document.body, (l, i) => {{ const t = i.time;
     e.style.transform = `scale(${{sc * fit}}) skewX(${{sk}}deg) translateX(${{Math.sin(k * 3.1) * 14}}px)`; }});
   const c = CUTS.find(x => t >= x && t < x + .12); document.getElementById('flash').style.opacity = c != null ? (1 - (t - c) / .12) * .85 : 0;
   const lastCut = [0, ...CUTS].filter(x => x <= t).pop(), p = t - lastCut;
-  document.querySelectorAll('section video').forEach(v => v.style.transform = `scale(${{1.06 + Math.exp(-p * 6) * .08 + p * .004}})`);
+  document.querySelectorAll('section video').forEach(v => v.style.transform = `scale(${{(+v.dataset.zoom) * (1.06 + Math.exp(-p * 6) * .08 + p * .004)}})`);
 }});
 </script>
 </body>

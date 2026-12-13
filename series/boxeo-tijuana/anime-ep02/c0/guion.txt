@@ -1,0 +1,12 @@
+# c0 · Apertura
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ CHUY=es-CR-JuanNeural
+@VOZ RAYO=es-PR-VictorNeural
+@VOZ ROSA=es-MX-DaliaNeural
+@VOZ MORRO=es-SV-RodrigoNeural
+@VOZ TOÑO=es-HN-CarlosNeural
+@VOZ NARRA=es-GT-AndresNeural
+NARRA|-6%|-8Hz|1.0|Dicen que en Tijuana… los que nacen sin nada, pelean por todo.
+NARRA|-6%|-8Hz|1.5|Una ciudad que nunca duerme, pegada a un muro. Gimnasios con goteras, peleas en estacionamientos… y chavales que sueñan con un cinturón.
+DIEGO|+2%|+3Hz|1.2|Tres meses antes de la noche más importante de mi vida… yo solo tenía una tarjeta, unos guantes rotos… y hambre.
+NARRA|-6%|-8Hz|22.0|De la calle al ring. Episodio dos: La Frontera.

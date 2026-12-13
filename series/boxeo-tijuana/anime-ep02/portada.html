@@ -1,0 +1,15 @@
+<!doctype html>
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="1">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/anime.js"></script></head>
+<body style="background:#000">
+<section class="scene" id="p" data-start="0" data-duration="1"></section>
+<script>
+const s = AN.svg(document.getElementById('p'), '#0b0a0f'); AN.bgVoid(s, '#2a0406');
+const R = AN.radial(s, 960, 520, { color: '#ff3a3a', inner: 260, op: .7 }); R.upd(0.3);
+AN.splat(s, 980, 300, 1.2, '#d8202a', 5);
+AN.face(s, 'rayo', 1430, 640, 1.35, { expr: 'smirk', rim: 'blue', flip: true });
+AN.face(s, 'diego', 520, 660, 1.55, { expr: 'rage', rim: 'red' });
+AN.halftone(s, 0, 0, 1920, 1080, .18);
+AN.sfx(s, 'DE LA CALLE AL RING', 960, 930, 150, -4, '#f2efe6', '#0b0a0f');
+AN.sfx(s, 'EP. 2', 1720, 170, 120, 8, '#d8202a', '#0b0a0f');
+</script></body></html>

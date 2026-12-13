@@ -1,0 +1,21 @@
+# c2 · Entrenamiento
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ CHUY=es-CR-JuanNeural
+@VOZ RAYO=es-PR-VictorNeural
+@VOZ ROSA=es-MX-DaliaNeural
+@VOZ MORRO=es-SV-RodrigoNeural
+@VOZ TOÑO=es-HN-CarlosNeural
+@VOZ NARRA=es-GT-AndresNeural
+DIEGO|+2%|+3Hz|2.4|Don Chuy no entrenaba como en las películas. Entrenaba como si quisiera matarte… o salvarte.
+CHUY|-8%|-10Hz|2.0|A la playa. Corriendo. Hasta el muro.
+DIEGO|+2%|+3Hz|3.0|Cada mañana corría por la arena de Playas de Tijuana, hasta donde el muro de la frontera se mete en el mar. Del otro lado, otro país. De este lado, yo.
+CHUY|-8%|-10Hz|2.0|El boxeo no se pega con el puño. Se pega con los pies, con la cadera, con el alma. El puño solo es el cartero.
+DIEGO|+2%|+3Hz|3.0|Me hacía esquivar pelotas de tenis. Al principio me pegaban todas.
+TOÑO|+10%|+3Hz|1.6|¡Treinta y dos de cuarenta! ¡Ya casi no te pegan, güey!
+DIEGO|+2%|+3Hz|3.0|Llantas en el deshuesadero. Cuerda hasta que no sentía las piernas. Sombra frente al espejo roto, una y otra vez.
+CHUY|-8%|-10Hz|2.0|Guardia alta. Cabeza en movimiento. Entra por abajo, sal por un lado. Un boxeador que no se mueve… es un costal con piernas.
+DIEGO|+2%|+3Hz|3.0|Y poco a poco, el costal empezó a sonar distinto.
+DIEGO|+2%|+3Hz|1.88|Semana uno. Semana cuatro. Semana ocho.
+CHUY|-8%|-10Hz|1.5|¿Ves esto? El hígado. No se entrena, muchacho. Un buen golpe aquí… y hasta un toro se arrodilla.
+TOÑO|+8%|+3Hz|1.5|Oye, Diego… yo también llegué aquí sin nada. Si llegas al torneo, voy a estar en tu esquina.
+DIEGO|+2%|+3Hz|1.88|Era la primera vez que alguien me decía eso.

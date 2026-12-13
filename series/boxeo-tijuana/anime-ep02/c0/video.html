@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- De la calle al ring · Episodio 2 (anime) · bloque c0 -->
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="51.57">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/cm.js"></script><script src="lib/anime.js"></script><script src="lib/animeshots.js"></script>
+<style>body{background:#000} .cap{top:930px} #bars:before,#bars:after{content:"";position:absolute;left:0;right:0;height:46px;background:#000;z-index:7} #bars:before{top:0} #bars:after{bottom:0}
+#spk{position:absolute;left:50%;transform:translateX(-50%);top:862px;padding:6px 26px;background:rgba(0,0,0,.85);border-radius:8px;z-index:9;text-align:center;font:800 30px Inter;letter-spacing:.14em;text-shadow:0 3px 12px #000;opacity:0}</style></head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.45" data-duck="0.4" data-fade-out="1"></audio>
+<audio src="sfx.mp3" data-volume="0.6"></audio>
+<section class="scene" id="sh0" data-start="0" data-duration="5.49"></section>
+<section class="scene" id="sh1" data-start="5.45" data-duration="5.04"></section>
+<section class="scene" id="sh2" data-start="10.45" data-duration="3.44"></section>
+<section class="scene" id="sh3" data-start="13.85" data-duration="2.44"></section>
+<section class="scene" id="sh4" data-start="16.25" data-duration="5.86"></section>
+<section class="scene" id="sh5" data-start="22.07" data-duration="2.43"></section>
+<section class="scene" id="sh6" data-start="24.46" data-duration="6.54"></section>
+<section class="scene" id="sh7" data-start="30.96" data-duration="5.55"></section>
+<section class="scene" id="sh8" data-start="36.47" data-duration="3.54"></section>
+<section class="scene" id="sh9" data-start="39.97" data-duration="3.04"></section>
+<section class="scene" id="sh10" data-start="42.97" data-duration="2.04"></section>
+<section class="scene" id="sh11" data-start="44.97" data-duration="6.64"></section>
+<div id="bars"></div><div id="spk"></div><div id="caps"></div>
+<script>
+const LT = [[0.3, 4.452, "NARRA"], [5.452, 14.751, "NARRA"], [16.251, 23.265, "DIEGO"], [24.465, 28.567, "NARRA"]];
+gm.wait(fetch('voz.json').then(r => r.json()).then(words => {
+  const tl = gm.timeline(null, { global: true }), $ = id => document.getElementById(id);
+  SH.eye($('sh0'), { tl, LT, t0: 0, t1: 5.45 }, {"glow": "red", "at": 1.2});
+  SH.est($('sh1'), { tl, LT, t0: 5.45, t1: 10.45 }, {"bg": "night", "txt": "TIJUANA", "sub": "BAJA CALIFORNIA · MÉXICO"});
+  SH.fight($('sh2'), { tl, LT, t0: 10.45, t1: 13.85 }, {"close": true, "bg": "red", "speed": true, "ev": [{"who": "A", "type": "jab", "t": 11.05}, {"who": "B", "type": "cross", "t": 12.05, "hit": true}, {"who": "A", "type": "upper", "t": 13.45, "hit": true, "d": 0.4}]});
+  SH.impact($('sh3'), { tl, LT, t0: 13.85, t1: 16.25 }, {"sfx": "¡PAM!"});
+  SH.face($('sh4'), { tl, LT, t0: 16.25, t1: 22.07 }, {"who": "diego", "expr": "grit", "bg": "void", "rim": "red", "speed": "red"});
+  SH.fist($('sh5'), { tl, LT, t0: 22.07, t1: 24.46 }, {"sfx": "¡HAMBRE!"});
+  SH.title($('sh6'), { tl, LT, t0: 24.46, t1: 30.96 }, {});
+  SH.panels($('sh7'), { tl, LT, t0: 30.96, t1: 36.47 }, {"list": [["diego", "grit", "red"], ["rayo", "smirk", "blue"], ["chuy", "calm", null]]});
+  SH.train($('sh8'), { tl, LT, t0: 36.47, t1: 39.97 }, {"kind": "run"});
+  SH.fight($('sh9'), { tl, LT, t0: 39.97, t1: 42.97 }, {"close": false, "bg": "ring", "speed": true, "ev": [{"who": "B", "type": "jab", "t": 40.47}, {"who": "A", "type": "dodge", "t": 40.47, "d": 0.5}, {"who": "A", "type": "body", "t": 41.47, "hit": true}]});
+  SH.impact($('sh10'), { tl, LT, t0: 42.97, t1: 44.97 }, {"sfx": "LA FRONTERA"});
+  SH.title($('sh11'), { tl, LT, t0: 44.97, t1: 51.57 }, {});
+  const NAMES = { DIEGO: ['DIEGO', '#ff5a5a'], CHUY: ['DON CHUY', '#e8e2d0'], RAYO: ['RAYO SALAZAR', '#7fd6ff'], ROSA: ['ROSA · SU MADRE', '#ff9ac6'], MORRO: ['EL MORRO', '#8ad04a'], 'TOÑO': ['TOÑO', '#ffb030'], NARRA: ['NARRADOR', '#bbbbbb'] };
+  gm.onFrame(document.body, (l, i) => { const ln = LT.find(x => i.time >= x[0] - .05 && i.time <= x[1] + .1), el = $('spk'); if (ln) { el.textContent = NAMES[ln[2]][0]; el.style.color = NAMES[ln[2]][1]; el.style.opacity = 1; } else el.style.opacity = 0; });
+  return CM.captions(words, 0);
+}));
+</script>
+</body>
+</html>

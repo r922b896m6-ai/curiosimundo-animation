@@ -1,0 +1,50 @@
+[
+{
+"spk": "DIEGO",
+"start": 0.3,
+"end": 6.863,
+"text": "Las noches eran otra pelea. Mi madre llegaba de la maquila a las once, con las manos hinchadas."
+},
+{
+"spk": "ROSA",
+"start": 8.423,
+"end": 12.628,
+"text": "¿Otra vez boxeo, Diego? Mírate esas manos."
+},
+{
+"spk": "DIEGO",
+"start": 13.408,
+"end": 15.226,
+"text": "Mire las suyas, amá."
+},
+{
+"spk": "ROSA",
+"start": 15.876,
+"end": 18.474,
+"text": "Yo trabajo para que tú no tengas que pelear."
+},
+{
+"spk": "DIEGO",
+"start": 19.774,
+"end": 23.454,
+"text": "Y yo peleo para que usted no tenga que trabajar así toda la vida."
+},
+{
+"spk": "ROSA",
+"start": 25.014,
+"end": 27.089,
+"text": "Entonces… no pierdas."
+},
+{
+"spk": "DIEGO",
+"start": 29.039,
+"end": 39.127,
+"text": "En la pared estaba la foto de mi papá, con sus guantes de aficionado. Nunca llegó a pelear en serio. Se fue al otro lado a trabajar… y no volvió."
+},
+{
+"spk": "DIEGO",
+"start": 41.127,
+"end": 43.652,
+"text": "Esa noche dormí con los guantes puestos."
+}
+]

@@ -1,0 +1,15 @@
+# c5 · Final
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ CHUY=es-CR-JuanNeural
+@VOZ RAYO=es-PR-VictorNeural
+@VOZ ROSA=es-MX-DaliaNeural
+@VOZ MORRO=es-SV-RodrigoNeural
+@VOZ TOÑO=es-HN-CarlosNeural
+@VOZ NARRA=es-GT-AndresNeural
+CHUY|-8%|-10Hz|1.3|No está mal, burro. Todavía pegas con el corazón y no con la cabeza… pero ya pegas con el cuerpo.
+DIEGO|+2%|+3Hz|0.65|¿Entonces me mete al torneo?
+CHUY|-8%|-10Hz|1.95|Te metí ayer.
+DIEGO|+2%|+3Hz|1.95|Esa noche, desde la azotea, se veían las luces de los dos lados de la frontera. Faltaba un mes. Y por primera vez… no tenía miedo. Tenía hambre.
+NARRA|-6%|-8Hz|1.95|En el próximo episodio: el Torneo de Novatos de Baja California. Rivales nuevos. Un golpe prohibido. Y un secreto de Don Chuy.
+DIEGO|+4%|+4Hz|0|No te lo pierdas. ¿Quién crees que gane el torneo? Te leo en los comentarios.
+NARRA|-6%|-8Hz|14.0|De la calle al ring. Una historia original de ficción.

@@ -1,0 +1,26 @@
+# c1 · El gimnasio
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ CHUY=es-CR-JuanNeural
+@VOZ RAYO=es-PR-VictorNeural
+@VOZ ROSA=es-MX-DaliaNeural
+@VOZ MORRO=es-SV-RodrigoNeural
+@VOZ TOÑO=es-HN-CarlosNeural
+@VOZ NARRA=es-GT-AndresNeural
+DIEGO|+2%|+3Hz|1.2|Seis de la mañana. El Gimnasio La Frontera olía a sudor, a cuero viejo… y a sueños que nadie había cumplido.
+MORRO|+10%|+6Hz|0.45|¿Y este quién es? ¿El de los coches?
+TOÑO|+8%|+2Hz|0.9|Es el morro que tumbó al Tanque en el estacionamiento.
+RAYO|+4%|+0Hz|0.6|¿Al Tanque? El Tanque se cae solo, carnal. Yo lo he visto.
+DIEGO|+2%|+3Hz|1.2|Rayo Salazar. Diecinueve años, campeón estatal juvenil. El orgullo del gimnasio… y lo sabía.
+RAYO|+6%|+2Hz|0.46|Oye, novato, ¿sabes lo que es un jab?
+DIEGO|+4%|+3Hz|0.46|Sé lo que es un puñetazo.
+MORRO|+14%|+8Hz|1.38|¡Uy! ¡Le contestó!
+DIEGO|+0%|+2Hz|1.72|Don Chuy había entrenado a tres campeones nacionales. Los tres se fueron a pelear al otro lado… y ninguno volvió a visitarlo.
+CHUY|-8%|-10Hz|0.9|Llegaste. Pensé que no ibas a venir.
+DIEGO|+4%|+3Hz|0.6|Usted dijo a las seis.
+CHUY|-8%|-10Hz|1.49|Y son las seis y un minuto. Ponte los guantes. Pégale al costal. Con todo.
+DIEGO|+2%|+3Hz|2.24|Respiré. Pensé en mi madre, en los coches, en los trescientos pesos… y pegué.
+MORRO|+12%|+8Hz|0.45|¡No manches! ¡Reventó la cadena!
+TOÑO|+10%|+3Hz|1.49|Ese costal pesa sesenta kilos…
+CHUY|-8%|-10Hz|0.75|Tienes puño de piedra, muchacho. Y cabeza de burro. Pegas con el brazo, no con el cuerpo. Eso se arregla.
+CHUY|-8%|-10Hz|1.49|Tres meses. Si aguantas tres meses aquí, te meto al torneo de novatos de Baja California.
+RAYO|+4%|+0Hz|1.49|Tres meses… si no se raja antes.

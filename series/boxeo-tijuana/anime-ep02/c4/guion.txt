@@ -1,0 +1,31 @@
+# c4 · Sparring
+@VOZ DIEGO=es-MX-JorgeNeural
+@VOZ CHUY=es-CR-JuanNeural
+@VOZ RAYO=es-PR-VictorNeural
+@VOZ ROSA=es-MX-DaliaNeural
+@VOZ MORRO=es-SV-RodrigoNeural
+@VOZ TOÑO=es-HN-CarlosNeural
+@VOZ NARRA=es-GT-AndresNeural
+DIEGO|+2%|+3Hz|2.17|Dos meses después, Don Chuy me subió al ring. Contra él.
+RAYO|+4%|+0Hz|1.3|Por fin. Tranquilo, novato. Nomás te voy a enseñar cómo se boxea de verdad.
+CHUY|-8%|-10Hz|2.61|Tres rounds. Sin cascos de lujo. Boxeen.
+DIEGO|+4%|+3Hz|4.35|Rayo era rápido. Demasiado rápido. Lo vi moverse… y ya me había pegado tres veces.
+MORRO|+12%|+6Hz|1.3|¡Uno, dos, tres! ¡Lo está haciendo bailar!
+RAYO|+4%|+0Hz|2.61|¿Ese es el puño de piedra? No me puedes pegar si no me alcanzas.
+DIEGO|+2%|+3Hz|4.35|Tenía razón. Cada vez que lanzaba, él ya no estaba ahí. Primer round: suyo.
+CHUY|-8%|-10Hz|1.3|Deja de perseguirlo. Él no te va a esperar. Haz que él venga a ti.
+DIEGO|+2%|+3Hz|1.09|¿Cómo?
+CHUY|-8%|-10Hz|3.26|Guardia cerrada. Cabeza en péndulo. Aguanta… y cuando entre, entra tú también.
+DIEGO|+4%|+3Hz|4.35|Segundo round. Cerré la guardia. Moví la cabeza, de un lado a otro, como un péndulo. Sus golpes empezaron a rozarme… y a fallar.
+RAYO|+6%|+2Hz|2.17|¡Deja de esconderte!
+DIEGO|+2%|+3Hz|3.26|Se enojó. Y cuando un boxeador rápido se enoja… se acerca.
+TOÑO|+12%|+4Hz|1.74|¡Ahora, Diego, ahora!
+DIEGO|+10%|+5Hz|3.26|Me agaché. Entré. Gancho al hígado.
+MORRO|+12%|+8Hz|2.17|¡Le dolió! ¡Le dolió!
+DIEGO|+6%|+4Hz|3.26|Y por primera vez… sentí que el golpe no salía de mi brazo. Salía de mis pies, de mi cadera… de todo lo que había cargado.
+DIEGO|+14%|+6Hz|4.78|Uppercut.
+TOÑO|+10%|+4Hz|2.61|¡Rayo está en la lona!
+CHUY|-8%|-10Hz|2.17|¡Alto! Se acabó.
+RAYO|+0%|-2Hz|2.61|Ese golpe… ¿de dónde lo sacaste?
+DIEGO|+2%|+3Hz|3.26|Del estacionamiento. De la playa. De las manos de mi madre.
+RAYO|+2%|+0Hz|3.26|Nos vemos en el torneo, novato. Ahí no va a ser sparring.

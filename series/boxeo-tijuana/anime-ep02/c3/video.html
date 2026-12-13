@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- De la calle al ring · Episodio 2 (anime) · bloque c3 -->
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="46.65">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/cm.js"></script><script src="lib/anime.js"></script><script src="lib/animeshots.js"></script>
+<style>body{background:#000} .cap{top:930px} #bars:before,#bars:after{content:"";position:absolute;left:0;right:0;height:46px;background:#000;z-index:7} #bars:before{top:0} #bars:after{bottom:0}
+#spk{position:absolute;left:50%;transform:translateX(-50%);top:862px;padding:6px 26px;background:rgba(0,0,0,.85);border-radius:8px;z-index:9;text-align:center;font:800 30px Inter;letter-spacing:.14em;text-shadow:0 3px 12px #000;opacity:0}</style></head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.45" data-duck="0.4" data-fade-out="1"></audio>
+<audio src="sfx.mp3" data-volume="0.6"></audio>
+<section class="scene" id="sh0" data-start="0" data-duration="8.46"></section>
+<section class="scene" id="sh1" data-start="8.42" data-duration="5.03"></section>
+<section class="scene" id="sh2" data-start="13.41" data-duration="6.4"></section>
+<section class="scene" id="sh3" data-start="19.77" data-duration="5.28"></section>
+<section class="scene" id="sh4" data-start="25.01" data-duration="4.07"></section>
+<section class="scene" id="sh5" data-start="29.04" data-duration="12.13"></section>
+<section class="scene" id="sh6" data-start="41.13" data-duration="5.56"></section>
+<div id="bars"></div><div id="spk"></div><div id="caps"></div>
+<script>
+const LT = [[0.3, 6.863, "DIEGO"], [8.423, 12.628, "ROSA"], [13.408, 15.226, "DIEGO"], [15.876, 18.474, "ROSA"], [19.774, 23.454, "DIEGO"], [25.014, 27.089, "ROSA"], [29.039, 39.127, "DIEGO"], [41.127, 43.652, "DIEGO"]];
+gm.wait(fetch('voz.json').then(r => r.json()).then(words => {
+  const tl = gm.timeline(null, { global: true }), $ = id => document.getElementById(id);
+  SH.est($('sh0'), { tl, LT, t0: 0, t1: 8.42 }, {"bg": "home", "txt": "11:00 PM", "sub": "CASA DE LOS RAMÍREZ"});
+  SH.face($('sh1'), { tl, LT, t0: 8.42, t1: 13.41 }, {"who": "rosa", "expr": "sad", "bg": "home"});
+  SH.two($('sh2'), { tl, LT, t0: 13.41, t1: 19.77 }, {"a": "diego", "b": "rosa", "ea": "calm", "eb": "sad", "bg": "home"});
+  SH.face($('sh3'), { tl, LT, t0: 19.77, t1: 25.01 }, {"who": "diego", "expr": "grit", "bg": "home", "rim": "red"});
+  SH.face($('sh4'), { tl, LT, t0: 25.01, t1: 29.04 }, {"who": "rosa", "expr": "calm", "bg": "home", "zoom": [1.1, 1.2]});
+  SH.photo($('sh5'), { tl, LT, t0: 29.04, t1: 41.13 }, {});
+  SH.roof($('sh6'), { tl, LT, t0: 41.13, t1: 46.65 }, {});
+  const NAMES = { DIEGO: ['DIEGO', '#ff5a5a'], CHUY: ['DON CHUY', '#e8e2d0'], RAYO: ['RAYO SALAZAR', '#7fd6ff'], ROSA: ['ROSA · SU MADRE', '#ff9ac6'], MORRO: ['EL MORRO', '#8ad04a'], 'TOÑO': ['TOÑO', '#ffb030'], NARRA: ['NARRADOR', '#bbbbbb'] };
+  gm.onFrame(document.body, (l, i) => { const ln = LT.find(x => i.time >= x[0] - .05 && i.time <= x[1] + .1), el = $('spk'); if (ln) { el.textContent = NAMES[ln[2]][0]; el.style.color = NAMES[ln[2]][1]; el.style.opacity = 1; } else el.style.opacity = 0; });
+  return CM.captions(words, 0);
+}));
+</script>
+</body>
+</html>

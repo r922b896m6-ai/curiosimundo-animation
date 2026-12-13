@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- De la calle al ring · Episodio 2 (anime) · bloque c5 -->
+<html data-width="1920" data-height="1080" data-fps="30" data-duration="66.33">
+<head><link rel="stylesheet" href="lib/cm.css"><script src="lib/cm.js"></script><script src="lib/anime.js"></script><script src="lib/animeshots.js"></script>
+<style>body{background:#000} .cap{top:930px} #bars:before,#bars:after{content:"";position:absolute;left:0;right:0;height:46px;background:#000;z-index:7} #bars:before{top:0} #bars:after{bottom:0}
+#spk{position:absolute;left:50%;transform:translateX(-50%);top:862px;padding:6px 26px;background:rgba(0,0,0,.85);border-radius:8px;z-index:9;text-align:center;font:800 30px Inter;letter-spacing:.14em;text-shadow:0 3px 12px #000;opacity:0}</style></head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.45" data-duck="0.4" data-fade-out="1"></audio>
+<audio src="sfx.mp3" data-volume="0.6"></audio>
+<section class="scene" id="sh0" data-start="0" data-duration="9.84"></section>
+<section class="scene" id="sh1" data-start="9.8" data-duration="5.73"></section>
+<section class="scene" id="sh2" data-start="15.49" data-duration="6.04"></section>
+<section class="scene" id="sh3" data-start="21.49" data-duration="7.75"></section>
+<section class="scene" id="sh4" data-start="29.2" data-duration="5.04"></section>
+<section class="scene" id="sh5" data-start="34.2" data-duration="7.34"></section>
+<section class="scene" id="sh6" data-start="41.5" data-duration="5.94"></section>
+<section class="scene" id="sh7" data-start="47.4" data-duration="18.97"></section>
+<div id="bars"></div><div id="spk"></div><div id="caps"></div>
+<script>
+const LT = [[0.3, 8.499, "CHUY"], [9.799, 11.653, "DIEGO"], [12.303, 13.537, "CHUY"], [15.487, 27.255, "DIEGO"], [29.205, 39.55, "NARRA"], [41.5, 47.395, "DIEGO"], [47.395, 51.325, "NARRA"]];
+gm.wait(fetch('voz.json').then(r => r.json()).then(words => {
+  const tl = gm.timeline(null, { global: true }), $ = id => document.getElementById(id);
+  SH.face($('sh0'), { tl, LT, t0: 0, t1: 9.8 }, {"who": "chuy", "expr": "smirk", "bg": "gym"});
+  SH.two($('sh1'), { tl, LT, t0: 9.8, t1: 15.49 }, {"a": "diego", "b": "chuy", "ea": "shock", "eb": "smirk"});
+  SH.roof($('sh2'), { tl, LT, t0: 15.49, t1: 21.49 }, {});
+  SH.face($('sh3'), { tl, LT, t0: 21.49, t1: 29.2 }, {"who": "diego", "expr": "calm", "bg": "night", "rim": "red"});
+  SH.panels($('sh4'), { tl, LT, t0: 29.2, t1: 34.2 }, {"list": [["diego", "grit", "red"], ["rayo", "grit", "blue"], ["chuy", "calm", null]]});
+  SH.impact($('sh5'), { tl, LT, t0: 34.2, t1: 41.5 }, {"sfx": "TORNEO"});
+  SH.title($('sh6'), { tl, LT, t0: 41.5, t1: 47.4 }, {"l1": "DE LA CALLE AL RING", "l2": "PRÓXIMO EPISODIO · EL TORNEO"});
+  SH.credits($('sh7'), { tl, LT, t0: 47.4, t1: 66.33 }, {"lines": ["DE LA CALLE AL RING", "Episodio 2 · La Frontera", "Diego Ramírez", "Don Chuy · Rayo Salazar · Rosa · Toño · El Morro", "Historia original de ficción", "Todos los personajes son inventados", "GRACIAS POR VER", "¿Quién gana el torneo? Escríbelo en comentarios"]});
+  const NAMES = { DIEGO: ['DIEGO', '#ff5a5a'], CHUY: ['DON CHUY', '#e8e2d0'], RAYO: ['RAYO SALAZAR', '#7fd6ff'], ROSA: ['ROSA · SU MADRE', '#ff9ac6'], MORRO: ['EL MORRO', '#8ad04a'], 'TOÑO': ['TOÑO', '#ffb030'], NARRA: ['NARRADOR', '#bbbbbb'] };
+  gm.onFrame(document.body, (l, i) => { const ln = LT.find(x => i.time >= x[0] - .05 && i.time <= x[1] + .1), el = $('spk'); if (ln) { el.textContent = NAMES[ln[2]][0]; el.style.color = NAMES[ln[2]][1]; el.style.opacity = 1; } else el.style.opacity = 0; });
+  return CM.captions(words, 0);
+}));
+</script>
+</body>
+</html>

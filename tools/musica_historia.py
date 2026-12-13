@@ -102,6 +102,13 @@ def mood(t0, t1, kind):
     elif kind == 'title':
         timp(38, t0, .35); strings([50, 57, 62, 65], t0, L + .5, cut=1600, g=.06, a=.3, r=1.5)
         for i, (m, d) in enumerate([(62, .8), (65, .8), (69, 1.2), (67, .8), (65, 2.0)]): lead(m, t0 + .4 + sum(x[1] for x in [(62, .8), (65, .8), (69, 1.2), (67, .8), (65, 2.0)][:i]), d, .05)
+    elif kind == 'hope':   # hopecore: D–A–Bm–G con arpegio de campanita suave y cuerdas cálidas
+        B = 60 / 72; prog = [[50, 57, 62, 66], [45, 52, 57, 61], [47, 54, 59, 62], [43, 50, 55, 59]]; k = 0
+        while t0 + k * 4 * B < t1:
+            st = t0 + k * 4 * B; ch = prog[k % 4]; strings(ch, st, min(4 * B + .6, t1 - st + .6), cut=1500, g=.042, a=.8, r=1.2); low(ch[0] - 12, st, min(4 * B, t1 - st), .045)
+            for j, m in enumerate([ch[1] + 12, ch[2] + 12, ch[3] + 12, ch[2] + 12, ch[1] + 24, ch[3] + 12, ch[2] + 12, ch[3] + 12]):
+                if st + j * B / 2 < t1 - .2: bell(m, st + j * B / 2, .028, (-.3, .3)[j % 2])
+            k += 1
     elif kind == 'end':
         strings([50, 57, 62, 66], t0, L + .5, cut=1800, g=.05, a=1, r=3)
         t = t0 + .8

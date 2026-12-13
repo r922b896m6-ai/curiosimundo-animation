@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- Hopecore · Día 1 · frases bíblicas (Reina-Valera 1909, dominio público). 9:16 -->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="45.8">
+<head>
+<style>
+body{margin:0;background:#050407;overflow:hidden;font-family:'Playfair Display',serif;color:#fff}
+.scene video.bg{position:absolute;inset:-60px;width:1200px;height:2040px;object-fit:cover;filter:blur(38px) brightness(.38) saturate(1.3)}
+.frame{position:absolute;left:90px;top:300px;width:900px;height:1200px;border-radius:46px;overflow:hidden;
+  box-shadow:0 0 0 3px rgba(255,255,255,.92),0 0 40px rgba(255,240,220,.45),0 0 120px rgba(255,220,180,.25)}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+#top{position:absolute;left:0;right:0;top:150px;text-align:center;z-index:5}
+#top .d{font:italic 400 64px 'Playfair Display';letter-spacing:.02em;text-shadow:0 0 24px rgba(255,235,200,.8)}
+#top .s{font:500 26px Inter;letter-spacing:.5em;color:#f3dcae;margin-top:10px;text-transform:lowercase}
+#sub{position:absolute;left:80px;right:80px;top:1555px;height:250px;z-index:5;text-align:center}
+.pg{position:absolute;left:0;right:0;top:0;font:italic 500 58px/1.22 'Playfair Display';text-transform:lowercase;opacity:0}
+.pg span{opacity:.22;text-shadow:0 0 18px rgba(255,236,205,.9),0 2px 6px rgba(0,0,0,.8)}
+#ref{position:absolute;left:0;right:0;top:1735px;z-index:6;text-align:center;font:600 30px Inter;letter-spacing:.42em;color:#ffe3a8;text-transform:lowercase;opacity:0;text-shadow:0 0 16px rgba(0,0,0,.9)}
+#grain{position:absolute;inset:0;z-index:8;pointer-events:none;opacity:.13;mix-blend-mode:overlay}
+#leak{position:absolute;inset:0;z-index:7;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle at 80% 18%,rgba(255,190,120,.35),rgba(0,0,0,0) 45%)}
+#spk{position:absolute;inset:0;z-index:6;pointer-events:none}
+</style>
+</head>
+<body>
+<audio src="voz.mp3"></audio>
+<audio src="musica.mp3" data-volume="0.5" data-duck="0.55" data-fade-in="1.5" data-fade-out="2.5"></audio>
+
+<section class="scene" id="s0" data-start="0" data-duration="11.6" data-exit="fade" data-exit-duration="0.8">
+  <video class="bg" src="clips/fiordo.mp4" muted></video>
+  <div class="frame"><video src="clips/fiordo.mp4" muted></video></div>
+</section>
+<section class="scene" id="s1" data-start="11.2" data-duration="19" data-enter="fade" data-enter-duration="0.8" data-exit="fade" data-exit-duration="0.8">
+  <video class="bg" src="clips/cielo.mp4" muted loop></video>
+  <div class="frame"><video src="clips/cielo.mp4" muted loop></video></div>
+</section>
+<section class="scene" id="s2" data-start="29.8" data-duration="16" data-enter="fade" data-enter-duration="0.8">
+  <video class="bg" src="clips/atardecer.mp4" muted loop></video>
+  <div class="frame"><video src="clips/atardecer.mp4" muted loop></video></div>
+</section>
+
+<div id="top"><div class="d">día 1</div><div class="s">frases bíblicas</div></div>
+<div id="ref"></div>
+<div id="sub"></div>
+<svg id="spk" viewBox="0 0 1080 1920"></svg>
+<svg id="grain" viewBox="0 0 1080 1920"><filter id="gn"><feTurbulence id="gt" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#gn)"/></svg>
+<div id="leak"></div>
+<script>
+gm.wait(Promise.all([fetch('voz.json').then(r => r.json()), fetch('lineas.json').then(r => r.json())]).then(([W, L]) => {
+  const $ = id => document.getElementById(id), sub = $('sub'), REF = { Filipenses: 'filipenses 4:13', 'Josué': 'josué 1:9', 'Isaías': 'isaías 41:10' };
+  // páginas de subtítulos: cada línea se corta en trozos de ≤6 palabras (o en signos de puntuación); la cita bíblica va aparte
+  const pages = [], refs = [];
+  L.forEach(l => {
+    let ws = W.filter(w => w.start >= l.start - .05 && w.end <= l.end + .1);
+    const ri = ws.findIndex(w => REF[w.word.replace(/\W/g, '')] || REF[w.word.replace(/[^\wáéíóúñ]/gi, '')]);
+    if (ri >= 0) { const key = Object.keys(REF).find(k => ws[ri].word.startsWith(k)); refs.push({ t: ws[ri].start, e: l.end + .7, txt: REF[key] }); ws = ws.slice(0, ri); }
+    let cur = [];
+    ws.forEach((w, i) => { cur.push(w); if (cur.length >= 6 || /[.,;:!?]$/.test(w.word) && cur.length >= 3 || i === ws.length - 1) { pages.push(cur); cur = []; } });
+  });
+  const els = pages.map(p => { const d = document.createElement('div'); d.className = 'pg';
+    p.forEach(w => { const s = document.createElement('span'); s.textContent = w.word + ' '; d.append(s); }); sub.append(d); return d; });
+  // chispas
+  const sp = Array.from({ length: 34 }, (_, i) => { const c = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    const x = 110 + ((i * 397) % 860), y = 330 + ((i * 613) % 1140), r = 5 + (i % 4) * 3;
+    c.setAttribute('d', `M${x} ${y - r * 2}Q${x} ${y} ${x + r * 2} ${y}Q${x} ${y} ${x} ${y + r * 2}Q${x} ${y} ${x - r * 2} ${y}Q${x} ${y} ${x} ${y - r * 2}Z`);
+    c.setAttribute('fill', '#fff6e0'); $('spk').append(c); return { c, x, y, ph: i * 1.7, sp: .5 + (i % 5) * .15 }; });
+  gm.onFrame(document.body, (l, i) => { const t = i.time;
+    pages.forEach((p, k) => { const a = p[0].start - .25, nx = pages[k + 1] ? pages[k + 1][0].start - .3 : 99, e = Math.min(nx, p[p.length - 1].end + 1.4);
+      const o = t < a || t > e ? 0 : Math.min(1, (t - a) / .3) * Math.min(1, (e - t) / .2); els[k].style.opacity = o;
+      els[k].style.transform = `translateY(${(1 - Math.min(1, (t - a) / .35)) * 18}px)`;
+      [...els[k].children].forEach((s, j) => s.style.opacity = .22 + .78 * Math.min(1, Math.max(0, (t - p[j].start + .08) / .18))); });
+    const r = refs.find(x => t >= x.t - .1 && t < x.e); const re = $('ref');
+    if (r) { re.textContent = '— ' + r.txt + ' —'; re.style.opacity = Math.min(1, (t - r.t + .1) / .4) * Math.min(1, (r.e - t) / .4); } else re.style.opacity = 0;
+    sp.forEach(s => { const k = Math.max(0, Math.sin(t * s.sp * 2 + s.ph)); s.c.setAttribute('opacity', Math.pow(k, 6) * .9);
+      s.c.setAttribute('transform', `translate(0 ${-((t * 12 * s.sp) % 80)})`); });
+    document.querySelectorAll('.frame video').forEach(v => v.style.transform = `scale(${1.04 + .03 * Math.sin(t * .15)})`);
+    $('gt').setAttribute('seed', Math.floor(t * 12) % 40);
+    $('leak').style.opacity = .55 + .35 * Math.sin(t * .6);
+  });
+}));
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Hopecore · Día 1 de frases bíblicas. Versículos: Reina-Valera 1909 (dominio público).
+@VOZ LOQ=es-ES-AlvaroNeural
+LOQ|+8%|+0Hz|0.5|¡Hola a todos! Hoy es el día uno. A partir de hoy, voy a publicar una frase de la Biblia cada día.
+LOQ|+8%|+0Hz|0.9|Si hoy la estabas necesitando, esto es para ti.
+LOQ|-6%|-2Hz|0.8|Todo lo puedo en Cristo que me fortalece. Filipenses, cuatro, trece.
+LOQ|-6%|-2Hz|0.9|Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres. Josué, uno, nueve.
+LOQ|-6%|-2Hz|0.8|No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo. Isaías, cuarenta y uno, diez.
+LOQ|+8%|+0Hz|2.0|Nos vemos mañana en el día dos. Dios te bendiga.

@@ -1,0 +1,9 @@
+# Hopecore · Día 3 (análisis de una frase). Mateo 11:28, Reina-Valera 1909 (dominio público, acentos actualizados).
+@VOZ LOQ=es-MX-JorgeNeural
+LOQ|+6%|+0Hz|0.8|Día tres publicando frases de la Biblia.
+LOQ|-4%|-2Hz|1.0|Mateo, once, veintiocho: Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar.
+LOQ|+4%|+0Hz|0.5|Fíjate a quién invita. No dice: vengan los fuertes, ni los que ya lo tienen todo resuelto. Dice: los cansados.
+LOQ|+4%|+0Hz|0.5|Y justo después habla de un yugo. El yugo era la madera que unía a dos bueyes para jalar la carga entre los dos.
+LOQ|+4%|+0Hz|0.5|O sea, no te promete una vida sin carga. Te promete que no la vas a cargar solo.
+LOQ|+4%|+0Hz|0.6|Descansar no siempre es dejar de luchar. A veces es dejar de pelear tú solo.
+LOQ|+0%|-2Hz|3.2|Así que si hoy estás agotado… no tienes que llegar fuerte. Solo tienes que llegar.

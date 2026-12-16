@@ -4,7 +4,7 @@ uso: python3 tools/dialogo.py <carpeta>   (lee <carpeta>/guion.txt)"""
 import asyncio, json, ssl, sys, subprocess, os, re
 import edge_tts, edge_tts.communicate as c
 if os.path.exists("/root/.ccr/ca-bundle.crt"):
-    c._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
+    c._SSL_CTX = c.SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
 d = sys.argv[1].rstrip('/') + '/'
 voices, segs = {}, []
 for l in open(d + 'guion.txt', encoding='utf-8'):

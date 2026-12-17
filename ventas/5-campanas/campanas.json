@@ -1,0 +1,17 @@
+{
+  "_nota": "Borrador. Nada de esto se crea en Meta hasta la orden. Estado inicial de todas: PAUSED.",
+  "presupuesto_diario_total_eur": 20,
+  "gasto_maximo_total_eur": 60,
+  "objetivo": "OUTCOME_SALES",
+  "pais": ["ES"],
+  "edad": [18, 45],
+  "campanas": [
+    { "nombre": "Anuncio 1 - ¿TU CUARTO ASÍ?", "creatividad": "../4-anuncios/anuncio1.mp4", "inicio": "09:00", "presupuesto_eur": 7 },
+    { "nombre": "Anuncio 2 - ANTES Y DESPUÉS", "creatividad": "../4-anuncios/anuncio2.mp4", "inicio": "14:00", "presupuesto_eur": 7 },
+    { "nombre": "Anuncio 3 - EL REGALO TOP", "creatividad": "../4-anuncios/anuncio3.mp4", "inicio": "20:00", "presupuesto_eur": 6 }
+  ],
+  "reglas_automaticas": [
+    "Pausar anuncio si gasto > 15 € sin ventas",
+    "Pausar todo si se alcanza gasto_maximo_total_eur"
+  ]
+}

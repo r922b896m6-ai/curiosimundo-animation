@@ -1,0 +1,9 @@
+# Hopecore · Día 4 (análisis de una frase). Isaías 41:10, Reina-Valera 1909 (dominio público, acentos actualizados).
+@VOZ LOQ=es-MX-JorgeNeural
+LOQ|+6%|+0Hz|0.8|Día cuatro publicando frases de la Biblia.
+LOQ|-4%|-2Hz|1.0|Isaías, cuarenta y uno, diez: No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.
+LOQ|+4%|+0Hz|0.5|Dios le hablaba a un pueblo que se sentía pequeño y rodeado de enemigos.
+LOQ|+4%|+0Hz|0.5|Y en el hebreo original, no desmayes es como decir: no mires a todos lados con angustia.
+LOQ|+4%|+0Hz|0.5|La diestra era la mano derecha, la mano fuerte. No te sostiene con la mano que le sobra. Te sostiene con la mejor.
+LOQ|+4%|+0Hz|0.6|Y fíjate que dice siempre, dos veces. No solo en los días buenos.
+LOQ|+0%|-2Hz|3.2|Así que si hoy no sabes hacia dónde mirar… mira hacia arriba. Hay una mano que no te suelta.

@@ -53,3 +53,6 @@ hashtags del canal). Flujo y guía: `produccion/README.md`.
 
 # Canal PIXELDATO (videojuegos)
 Para cualquier vídeo, guion o descripción de PIXELDATO, sigue `.claude/skills/pixeldato/SKILL.md`. Es un canal aparte de CURIOSIMUNDO: no mezcles marca, voz ni hashtags.
+
+# Sonidos meme para edits
+Biblioteca en `series/edits/sonidos-meme/` (sfx con nombre + calsoski 01–21). Catálogo y script para regenerarla: `series/edits/sonidos-meme-catalogo/`.

@@ -43,23 +43,6 @@ Dialogue: 0,0:00:14.42,0:00:15.02,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,
 Dialogue: 0,0:00:15.02,0:00:15.46,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ESTE CANAL
 Dialogue: 0,0:00:15.46,0:00:15.60,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DE
 Dialogue: 0,0:00:15.60,0:00:15.96,W,,0,0,0,,{\pos(360,860)\c&H00E5FF&\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MIERDA
-Dialogue: 0,0:00:15.96,0:00:16.76,W,,0,0,0,,{\pos(367,825)\frz6\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KLSK
-Dialogue: 0,0:00:16.76,0:00:17.80,W,,0,0,0,,{\pos(370,822)\frz12\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}XKBX
-Dialogue: 0,0:00:17.80,0:00:19.18,W,,0,0,0,,{\pos(342,787)\frz-12\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DFKW
-Dialogue: 0,0:00:19.18,0:00:20.06,W,,0,0,0,,{\pos(387,857)\frz-10\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KFOS
-Dialogue: 0,0:00:20.06,0:00:21.08,W,,0,0,0,,{\pos(381,833)\frz1\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LDDK
-Dialogue: 0,0:00:21.08,0:00:22.10,W,,0,0,0,,{\pos(326,813)\frz0\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOFK
-Dialogue: 0,0:00:22.10,0:00:23.14,W,,0,0,0,,{\pos(358,854)\frz4\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BOFK
-Dialogue: 0,0:00:23.14,0:00:24.14,W,,0,0,0,,{\pos(348,822)\frz-5\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BLFK
-Dialogue: 0,0:00:24.14,0:00:25.24,W,,0,0,0,,{\pos(381,794)\frz-12\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}JFOD
-Dialogue: 0,0:00:25.24,0:00:26.00,W,,0,0,0,,{\pos(304,816)\frz10\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KSKS
-Dialogue: 0,0:00:26.00,0:00:27.00,W,,0,0,0,,{\pos(352,846)\frz5\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KSKS
-Dialogue: 0,0:00:27.00,0:00:28.00,W,,0,0,0,,{\pos(334,833)\frz3\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KDOD
-Dialogue: 0,0:00:28.00,0:00:28.82,W,,0,0,0,,{\pos(413,789)\frz0\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}XBBL
-Dialogue: 0,0:00:28.82,0:00:29.88,W,,0,0,0,,{\pos(345,788)\frz1\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FNRUK
-Dialogue: 0,0:00:29.88,0:00:30.40,W,,0,0,0,,{\pos(370,820)\frz-8\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NLSJ
-Dialogue: 0,0:00:30.40,0:00:31.18,W,,0,0,0,,{\pos(308,824)\frz1\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FOBL
-Dialogue: 0,0:00:31.18,0:00:31.85,W,,0,0,0,,{\pos(363,814)\frz-1\c&H3A3AFF&\fs84\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FO
 Dialogue: 0,0:00:32.42,0:00:32.82,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DISCULPENES
 Dialogue: 0,0:00:32.82,0:00:33.00,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}QUE ME
 Dialogue: 0,0:00:33.00,0:00:33.16,W,,0,0,0,,{\pos(360,860)\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DIO UN

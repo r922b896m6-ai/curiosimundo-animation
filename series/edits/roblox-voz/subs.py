@@ -36,6 +36,7 @@ while i<len(norm):
 for n,(a,b,txt,k) in enumerate(groups):
     end=groups[n+1][0] if n+1<len(groups) and groups[n+1][0]-b<0.6 else b+0.25
     txt=txt.strip(',.').upper()
+    if k=='g': continue   # parte del grito/convulsión: sin subtítulos
     pop=r"\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)"
     if k=='g':
         import random; random.seed(n)
